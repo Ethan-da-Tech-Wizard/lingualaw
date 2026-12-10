@@ -1,0 +1,23 @@
+[package]
+name = "lingualaw"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "Native GPU-accelerated offline universal language learning, 39k Wiktionary dictionary, deterministic grammar law engine, and E2EE bilingual chat."
+
+[dependencies]
+iced = { version = "0.13", features = ["wgpu", "advanced", "tokio"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+aes-gcm = "0.10"
+pbkdf2 = { version = "0.12", features = ["simple"] }
+sha2 = "0.10"
+hmac = "0.12"
+rand = "0.8"
+base64 = "0.22"
+local-ip-address = "0.6"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
