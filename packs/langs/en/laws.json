@@ -1,0 +1,496 @@
+[
+  {
+    "id": "EN-LAW-01",
+    "lang": "en",
+    "category": "word_order",
+    "difficulty": 1,
+    "title": {
+      "en": "SVO Word Order (Subject + Verb + Object)",
+      "hi": "SVO शब्द क्रम (कर्ता + क्रिया + कर्म)"
+    },
+    "summary": {
+      "en": "English places the verb BEFORE the object: Subject → Verb → Object (opposite of Hindi SOV).",
+      "hi": "अंग्रेज़ी में क्रिया कर्म से पहले आती है: कर्ता → क्रिया → कर्म (हिंदी के SOV क्रम के विपरीत)।"
+    },
+    "formula": {
+      "en": "[Subject] + [Verb] + [Object]",
+      "hi": "[कर्ता] + [क्रिया] + [कर्म]"
+    },
+    "explanation": {
+      "en": "In English declarative sentences, the verb comes directly after the subject, and the object follows the verb. Hindi speakers often transfer SOV order into English (e.g., 'I water drink'), which sounds unnatural in English.",
+      "hi": "अंग्रेज़ी के साधारण वाक्यों में क्रिया कर्ता के तुरंत बाद आती है और कर्म क्रिया के बाद। हिंदी भाषी अक्सर SOV क्रम का अनुवाद कर देते हैं (जैसे 'I water drink'), जो अंग्रेज़ी में अशुद्ध है।"
+    },
+    "common_mistake": {
+      "en": "Putting the object before the verb like Hindi: 'I water drink' or 'She apple eats'.",
+      "hi": "हिंदी की तरह कर्म को क्रिया से पहले रखना: 'I water drink' या 'She apple eats'।"
+    },
+    "fix_rule": {
+      "en": "Place the main verb directly after the subject and move the object after the verb: 'I drink water', 'She eats an apple'.",
+      "hi": "मुख्य क्रिया को कर्ता के तुरंत बाद रखें और कर्म को क्रिया के बाद ले जाएँ: 'I drink water', 'She eats an apple'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं पानी पीता हूँ।",
+        "roman": "main paanii piitaa hoon.",
+        "en": "I drink water.",
+        "breakdown": "I (S) + drink (V) + water (O)"
+      },
+      {
+        "devanagari": "वह एक सेब खाती है।",
+        "roman": "vah ek seb khaatii hai.",
+        "en": "She eats an apple.",
+        "breakdown": "She (S) + eats (V) + an apple (O)"
+      },
+      {
+        "devanagari": "हम हिंदी सीखते हैं।",
+        "roman": "ham hindii siikhte hain.",
+        "en": "We learn Hindi.",
+        "breakdown": "We (S) + learn (V) + Hindi (O)"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-02",
+    "lang": "en",
+    "category": "agreement",
+    "difficulty": 1,
+    "title": {
+      "en": "Subject–'Be' Copula Agreement (am / is / are)",
+      "hi": "कर्ता–'Be' क्रिया संगति (am / is / are)"
+    },
+    "summary": {
+      "en": "The present-tense verb 'to be' must match the subject: I am; he/she/it is; we/you/they are.",
+      "hi": "वर्तमान काल की 'be' क्रिया कर्ता के अनुसार बदलती है: I am; he/she/it is; we/you/they are।"
+    },
+    "formula": {
+      "en": "I → am | he / she / it / singular noun → is | you / we / they / plural noun → are",
+      "hi": "I → am | he / she / it / एकवचन संज्ञा → is | you / we / they / बहुवचन संज्ञा → are"
+    },
+    "explanation": {
+      "en": "English 'be' has three distinct present forms: 'am' (only with I), 'is' (with singular third-person subjects like he, she, it, the book), and 'are' (with you, we, they, and plural nouns). Note that 'you' always takes 'are', whether singular or plural.",
+      "hi": "अंग्रेज़ी 'be' के तीन वर्तमान रूप हैं: 'am' (केवल I के साथ), 'is' (he, she, it या एकवचन संज्ञा के साथ), और 'are' (you, we, they या बहुवचन संज्ञा के साथ)। ध्यान दें कि 'you' के साथ हमेशा 'are' लगता है।"
+    },
+    "common_mistake": {
+      "en": "Mismatched copula forms such as 'I is happy', 'He are tall', 'They is here', or 'You is my friend'.",
+      "hi": "गलत सहायक क्रिया लगाना जैसे 'I is happy', 'He are tall', 'They is here', या 'You is my friend'।"
+    },
+    "fix_rule": {
+      "en": "Replace with the matching form: 'I am happy', 'He is tall', 'They are here', 'You are my friend'.",
+      "hi": "सही रूप का प्रयोग करें: 'I am happy', 'He is tall', 'They are here', 'You are my friend'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं खुश हूँ।",
+        "roman": "main khush hoon.",
+        "en": "I am happy.",
+        "breakdown": "I (1st sg) + am (be) + happy (adj)"
+      },
+      {
+        "devanagari": "वह मेरी दोस्त है।",
+        "roman": "vah merii dost hai.",
+        "en": "She is my friend.",
+        "breakdown": "She (3rd sg) + is (be) + my friend"
+      },
+      {
+        "devanagari": "वे कमरे में हैं।",
+        "roman": "ve kamre men hain.",
+        "en": "They are in the room.",
+        "breakdown": "They (3rd pl) + are (be) + in the room"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-03",
+    "lang": "en",
+    "category": "agreement",
+    "difficulty": 1,
+    "title": {
+      "en": "Third-Person Singular Present (-s / -es)",
+      "hi": "अन्य पुरुष एकवचन वर्तमान काल (-s / -es)"
+    },
+    "summary": {
+      "en": "In simple present affirmative sentences, add -s or -es to the verb ONLY for he, she, it, or a singular noun.",
+      "hi": "सामान्य वर्तमान के सकारात्मक वाक्यों में केवल he, she, it या एकवचन संज्ञा के साथ क्रिया में -s या -es जोड़ा जाता है।"
+    },
+    "formula": {
+      "en": "I / you / we / they + [base verb] | he / she / it + [verb + -s / -es]",
+      "hi": "I / you / we / they + [मूल क्रिया] | he / she / it + [क्रिया + -s / -es]"
+    },
+    "explanation": {
+      "en": "Most verbs add '-s' (eat → eats, work → works). Verbs ending in -o, -ch, -sh, -ss, -x add '-es' (go → goes, watch → watches). Verbs ending in consonant + y change -y to -ies (study → studies). 'have' becomes 'has'. Do NOT add -s for I, you, we, or they.",
+      "hi": "अधिकतर क्रियाओं में '-s' लगता है (eat → eats, work → works)। -o, -ch, -sh, -ss, -x से समाप्त क्रियाओं में '-es' (go → goes) और व्यंजन + y में '-ies' (study → studies) लगता है। 'have' का रूप 'has' होता है। I, you, we, they के साथ -s न लगाएँ।"
+    },
+    "common_mistake": {
+      "en": "Dropping -s with he/she/it ('He go to work', 'She eat food') or adding -s with I/they ('I goes', 'They eats').",
+      "hi": "he/she/it के साथ -s छोड़ देना ('He go to work', 'She eat food') या I/they के साथ -s लगा देना ('I goes', 'They eats')।"
+    },
+    "fix_rule": {
+      "en": "Add -s/-es for he/she/it ('He goes', 'She eats'); use the bare base form for I/you/we/they ('I go', 'They eat').",
+      "hi": "he/she/it के साथ -s/-es लगाएँ ('He goes', 'She eats'); I/you/we/they के साथ मूल रूप रखें ('I go', 'They eat')।"
+    },
+    "examples": [
+      {
+        "devanagari": "वह स्कूल जाता है।",
+        "roman": "vah skool jaataa hai.",
+        "en": "He goes to school.",
+        "breakdown": "He (3rd sg) + goes (go + -es) + to school"
+      },
+      {
+        "devanagari": "वह किताब पढ़ती है।",
+        "roman": "vah kitaab padhtii hai.",
+        "en": "She reads a book.",
+        "breakdown": "She (3rd sg) + reads (read + -s) + a book"
+      },
+      {
+        "devanagari": "वे चाय पीते हैं।",
+        "roman": "ve chaay piite hain.",
+        "en": "They drink tea.",
+        "breakdown": "They (3rd pl) + drink (base verb) + tea"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-04",
+    "lang": "en",
+    "category": "articles",
+    "difficulty": 1,
+    "title": {
+      "en": "Indefinite Articles 'a' vs 'an' (Based on Vowel Sound)",
+      "hi": "अनिश्चित उपपद 'a' बनाम 'an' (स्वर ध्वनि के आधार पर)"
+    },
+    "summary": {
+      "en": "Use 'an' before a vowel SOUND (a, e, i, o, u sounds) and 'a' before a consonant SOUND—spelling alone is not enough.",
+      "hi": "स्वर ध्वनि (a, e, i, o, u के उच्चारण) से पहले 'an' और व्यंजन ध्वनि से पहले 'a' का प्रयोग करें—केवल वर्तनी (spelling) नहीं, ध्वनि देखें।"
+    },
+    "formula": {
+      "en": "a + [consonant sound: a book, a university ('yoo-')] | an + [vowel sound: an apple, an hour (silent 'h')]",
+      "hi": "a + [व्यंजन ध्वनि: a book, a university ('यू-')] | an + [स्वर ध्वनि: an apple, an hour ('आवर')]"
+    },
+    "explanation": {
+      "en": "Hindi has no articles, so learners must choose 'a' or 'an' before singular countable nouns. Focus on pronunciation: 'hour' and 'honest' start with a silent 'h', so they take 'an' ('an hour'). 'university' and 'uniform' begin with a 'y' consonant sound, so they take 'a' ('a university').",
+      "hi": "हिंदी में article नहीं होते, इसलिए एकवचन गणनीय संज्ञा से पहले 'a' या 'an' चुनते समय उच्चारण पर ध्यान दें। 'hour' और 'honest' में 'h' मौन होता है ('an hour'), जबकि 'university' की ध्वनि 'य' (व्यंजन) से शुरू होती है ('a university')।"
+    },
+    "common_mistake": {
+      "en": "Writing 'a apple', 'an book', 'a hour', or 'an university'.",
+      "hi": "'a apple', 'an book', 'a hour', या 'an university' लिखना।"
+    },
+    "fix_rule": {
+      "en": "Say the next word aloud: use 'an' for a vowel sound ('an apple', 'an hour') and 'a' for a consonant sound ('a book', 'a university').",
+      "hi": "अगले शब्द का उच्चारण देखें: स्वर ध्वनि के लिए 'an' ('an apple', 'an hour') और व्यंजन ध्वनि के लिए 'a' ('a book', 'a university') लगाएँ।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं एक सेब खाता हूँ।",
+        "roman": "main ek seb khaataa hoon.",
+        "en": "I eat an apple.",
+        "breakdown": "an (vowel sound) + apple"
+      },
+      {
+        "devanagari": "यह एक अच्छी किताब है।",
+        "roman": "yah ek acchii kitaab hai.",
+        "en": "This is a good book.",
+        "breakdown": "a (consonant sound 'g') + good book"
+      },
+      {
+        "devanagari": "एक घंटा और एक विश्वविद्यालय।",
+        "roman": "ek ghantaa aur ek vishvavidyaalay.",
+        "en": "An hour and a university.",
+        "breakdown": "an + hour (silent h) | a + university ('yoo-' sound)"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-05",
+    "lang": "en",
+    "category": "prepositions",
+    "difficulty": 1,
+    "title": {
+      "en": "Prepositions Precede Nouns (Opposite of Hindi Postpositions)",
+      "hi": "संबंधसूचक अव्यय संज्ञा से पहले आते हैं (हिंदी परसर्गों के विपरीत)"
+    },
+    "summary": {
+      "en": "English puts prepositions (in, on, at, to, from, for) BEFORE the noun phrase, directly opposite to Hindi postpositions.",
+      "hi": "अंग्रेज़ी में prepositions (in, on, at, to, from, for) हमेशा संज्ञा से पहले आते हैं, जो हिंदी के परसर्गों के ठीक विपरीत है।"
+    },
+    "formula": {
+      "en": "[Preposition: in / on / at / to / from / for] + [Article/Determiner] + [Noun]",
+      "hi": "[Preposition: in / on / at / to / from / for] + [Article] + [संज्ञा]"
+    },
+    "explanation": {
+      "en": "Where Hindi says 'कमरे में' (room in) and 'मेज़ पर' (table on), English flips the order: 'in the room', 'on the table'. Remember 'pre-position' literally means 'positioned before'.",
+      "hi": "जहाँ हिंदी में 'कमरे में' और 'मेज़ पर' होता है, अंग्रेज़ी में क्रम उलट जाता है: 'in the room', 'on the table'। 'Pre-position' का अर्थ ही 'पहले रखा हुआ' होता है।"
+    },
+    "common_mistake": {
+      "en": "Putting the preposition after the noun ('the room in') or dropping it ('I go market').",
+      "hi": "Preposition को संज्ञा के बाद रखना ('the room in') या छोड़ देना ('I go market')।"
+    },
+    "fix_rule": {
+      "en": "Always place the preposition before the noun phrase: 'in the room', 'on the table', 'to the market'.",
+      "hi": "Preposition को हमेशा संज्ञा से पहले रखें: 'in the room', 'on the table', 'to the market'।"
+    },
+    "examples": [
+      {
+        "devanagari": "किताब मेज़ पर है।",
+        "roman": "kitaab mez par hai.",
+        "en": "The book is on the table.",
+        "breakdown": "on (prep) + the table (noun phrase)"
+      },
+      {
+        "devanagari": "मैं कमरे में हूँ।",
+        "roman": "main kamre men hoon.",
+        "en": "I am in the room.",
+        "breakdown": "in (prep) + the room (noun phrase)"
+      },
+      {
+        "devanagari": "वह बाज़ार जाता है।",
+        "roman": "vah baazaar jaataa hai.",
+        "en": "He goes to the market.",
+        "breakdown": "to (prep) + the market (noun phrase)"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-06",
+    "lang": "en",
+    "category": "negation",
+    "difficulty": 2,
+    "title": {
+      "en": "Do-Support for Negation (do not / does not + Base Verb)",
+      "hi": "नकारात्मक वाक्यों में 'Do-Support' (do not / does not + मूल क्रिया)"
+    },
+    "summary": {
+      "en": "Negate simple present action verbs with 'do not / don't' (I/you/we/they) or 'does not / doesn't' (he/she/it), always followed by the BASE verb.",
+      "hi": "सामान्य वर्तमान की मुख्य क्रियाओं को नकारात्मक बनाने के लिए 'do not / don't' (I/you/we/they) या 'does not / doesn't' (he/she/it) के बाद हमेशा मूल क्रिया (base verb) लगती है।"
+    },
+    "formula": {
+      "en": "I/you/we/they + do not (don't) + [base verb] | he/she/it + does not (doesn't) + [base verb]",
+      "hi": "I/you/we/they + do not (don't) + [मूल क्रिया] | he/she/it + does not (doesn't) + [मूल क्रिया]"
+    },
+    "explanation": {
+      "en": "Unlike Hindi (which simply inserts 'नहीं'), English action verbs require the helper 'do/does' before 'not'. Because 'does' already carries the third-person '-s', the main verb MUST return to its bare base form ('He does not go', never 'He does not goes').",
+      "hi": "हिंदी (जहाँ केवल 'नहीं' जोड़ा जाता है) के विपरीत, अंग्रेज़ी में 'not' से पहले सहायक 'do/does' आवश्यक है। चूँकि 'does' पहले से ही '-s' ले लेता है, मुख्य क्रिया हमेशा मूल रूप में रहती है ('He does not go', न कि 'goes')।"
+    },
+    "common_mistake": {
+      "en": "Using 'don't' with he/she/it ('He don't like tea'), using 'doesn't' with I/they ('I doesn't go'), or keeping '-s' on the main verb ('She does not eats').",
+      "hi": "he/she/it के साथ 'don't' लगाना ('He don't like tea'), I/they के साथ 'doesn't' लगाना ('I doesn't go'), या मुख्य क्रिया में '-s' रखना ('She does not eats')।"
+    },
+    "fix_rule": {
+      "en": "Match do/does to the subject and keep the main verb in base form: 'He doesn't like tea', 'I don't go', 'She does not eat'.",
+      "hi": "कर्ता के अनुसार do/does चुनें और मुख्य क्रिया को मूल रूप में रखें: 'He doesn't like tea', 'I don't go', 'She does not eat'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं चाय नहीं पीता हूँ।",
+        "roman": "main chaay nahiin piitaa hoon.",
+        "en": "I do not drink tea.",
+        "breakdown": "I + do not + drink (base) + tea"
+      },
+      {
+        "devanagari": "वह स्कूल नहीं जाता है।",
+        "roman": "vah skool nahiin jaataa hai.",
+        "en": "He does not go to school.",
+        "breakdown": "He + does not + go (base) + to school"
+      },
+      {
+        "devanagari": "वे अंग्रेज़ी नहीं बोलते हैं।",
+        "roman": "ve angrezii nahiin bolte hain.",
+        "en": "They don't speak English.",
+        "breakdown": "They + don't + speak (base) + English"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-07",
+    "lang": "en",
+    "category": "questions",
+    "difficulty": 2,
+    "title": {
+      "en": "Do-Support for Questions (Do / Does + Subject + Base Verb?)",
+      "hi": "प्रश्नवाचक वाक्यों में 'Do-Support' (Do / Does + कर्ता + मूल क्रिया?)"
+    },
+    "summary": {
+      "en": "Form simple present Yes/No questions with 'Do' (I/you/we/they) or 'Does' (he/she/it) at the start, followed by the subject and the BASE verb.",
+      "hi": "सामान्य वर्तमान के हाँ/ना प्रश्न बनाने के लिए शुरुआत में 'Do' (I/you/we/they) या 'Does' (he/she/it), फिर कर्ता और उसके बाद मूल क्रिया (base verb) रखें।"
+    },
+    "formula": {
+      "en": "Do + [I / you / we / they] + [base verb]? | Does + [he / she / it] + [base verb]?",
+      "hi": "Do + [I / you / we / they] + [मूल क्रिया]? | Does + [he / she / it] + [मूल क्रिया]?"
+    },
+    "explanation": {
+      "en": "Just as in negation, 'Does' carries the third-person singular agreement, so the main verb stays in its base form ('Does she read books?', NOT 'Does she reads books?'). For Wh-questions, place the Wh-word before Do/Does ('What do you eat?').",
+      "hi": "नकारात्मक वाक्यों की तरह ही, 'Does' में एकवचन चिह्न होने के कारण मुख्य क्रिया मूल रूप में रहती है ('Does she read books?', न कि 'reads')। Wh-प्रश्नों में प्रश्न शब्द Do/Does से पहले आता है ('What do you eat?')।"
+    },
+    "common_mistake": {
+      "en": "Double-marking '-s' ('Does he goes?') or mismatching Do/Does ('Do she eat food?').",
+      "hi": "दोहरा '-s' लगाना ('Does he goes?') या Do/Does का गलत चुनाव करना ('Do she eat food?')।"
+    },
+    "fix_rule": {
+      "en": "Use 'Does' for he/she/it and 'Do' for I/you/we/they, always paired with the base verb: 'Does he go?', 'Does she eat food?'.",
+      "hi": "he/she/it के लिए 'Does' और I/you/we/they के लिए 'Do' के साथ मूल क्रिया लगाएँ: 'Does he go?', 'Does she eat food?'।"
+    },
+    "examples": [
+      {
+        "devanagari": "क्या आप हिंदी बोलते हैं?",
+        "roman": "kyaa aap hindii bolte hain?",
+        "en": "Do you speak Hindi?",
+        "breakdown": "Do + you + speak (base) + Hindi?"
+      },
+      {
+        "devanagari": "क्या वह बाज़ार जाता है?",
+        "roman": "kyaa vah baazaar jaataa hai?",
+        "en": "Does he go to the market?",
+        "breakdown": "Does + he + go (base) + to the market?"
+      },
+      {
+        "devanagari": "तुम क्या पढ़ते हो?",
+        "roman": "tum kyaa padhte ho?",
+        "en": "What do you read?",
+        "breakdown": "What + do + you + read (base)?"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-08",
+    "lang": "en",
+    "category": "adjectives",
+    "difficulty": 1,
+    "title": {
+      "en": "Adjectives Precede Nouns & Are Invariant",
+      "hi": "विशेषण संज्ञा से पहले आते हैं और अपरिवर्तनीय होते हैं"
+    },
+    "summary": {
+      "en": "English adjectives come before the noun and NEVER change for gender or plural number.",
+      "hi": "अंग्रेज़ी में विशेषण संज्ञा से पहले आते हैं और लिंग या बहुवचन के कारण कभी नहीं बदलते।"
+    },
+    "formula": {
+      "en": "[Invariant Adjective] + [Singular or Plural Noun] (good boy, good girl, good books)",
+      "hi": "[अपरिवर्तनीय विशेषण] + [एकवचन या बहुवचन संज्ञा] (good boy, good girl, good books)"
+    },
+    "explanation": {
+      "en": "Unlike Hindi ('अच्छा लड़का', 'अच्छी लड़की', 'अच्छे लड़के'), English adjectives have only ONE form. Never add '-s' to an adjective before a plural noun ('big houses', never 'bigs houses').",
+      "hi": "हिंदी ('अच्छा लड़का', 'अच्छी लड़की', 'अच्छे लड़के') के विपरीत, अंग्रेज़ी विशेषणों का केवल एक ही रूप होता है। बहुवचन संज्ञा से पहले विशेषण में कभी '-s' न जोड़ें ('big houses', न कि 'bigs houses')।"
+    },
+    "common_mistake": {
+      "en": "Adding plural '-s' to adjectives ('goods books', 'bigs rooms') or placing the adjective after the noun.",
+      "hi": "विशेषण में बहुवचन '-s' जोड़ना ('goods books', 'bigs rooms') या विशेषण को संज्ञा के बाद रखना।"
+    },
+    "fix_rule": {
+      "en": "Keep the adjective invariant and directly before the noun: 'good books', 'big rooms'.",
+      "hi": "विशेषण को अपरिवर्तित और संज्ञा से ठीक पहले रखें: 'good books', 'big rooms'।"
+    },
+    "examples": [
+      {
+        "devanagari": "यह एक अच्छी किताब है।",
+        "roman": "yah ek acchii kitaab hai.",
+        "en": "This is a good book.",
+        "breakdown": "a + good (invariant adj) + book (sg)"
+      },
+      {
+        "devanagari": "ये अच्छी किताबें हैं।",
+        "roman": "ye acchii kitaaben hain.",
+        "en": "These are good books.",
+        "breakdown": "good (still invariant!) + books (pl)"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-09",
+    "lang": "en",
+    "category": "tense_aspect",
+    "difficulty": 1,
+    "title": {
+      "en": "Present Continuous (am / is / are + verb-ing)",
+      "hi": "अपूर्ण वर्तमान काल (am / is / are + verb-ing)"
+    },
+    "summary": {
+      "en": "Describe actions happening right now using the matching 'be' auxiliary (am/is/are) plus the '-ing' form of the verb.",
+      "hi": "अभी चल रहे कार्य को व्यक्त करने के लिए कर्ता के अनुसार 'am / is / are' और मुख्य क्रिया में '-ing' जोड़ा जाता है।"
+    },
+    "formula": {
+      "en": "[Subject] + [am / is / are] + [verb + -ing] + ([Object])",
+      "hi": "[कर्ता] + [am / is / are] + [क्रिया + -ing] + ([कर्म])"
+    },
+    "explanation": {
+      "en": "This corresponds directly to Hindi 'रहा / रही / रहे + हूँ/है/हैं/हो'. Both parts are required in English: the 'be' auxiliary AND the '-ing' ending. Dropping 'am/is/are' ('I going') or dropping '-ing' ('I am go') is ungrammatical.",
+      "hi": "यह हिंदी के 'रहा / रही / रहे + हूँ/है/हैं/हो' के समान है। अंग्रेज़ी में दोनों भाग आवश्यक हैं: 'am/is/are' और '-ing'। किसी एक को छोड़ना ('I going' या 'I am go') अशुद्ध है।"
+    },
+    "common_mistake": {
+      "en": "Omitting 'be' ('She reading a book') or omitting '-ing' ('I am drink water').",
+      "hi": "'be' क्रिया छोड़ देना ('She reading a book') या '-ing' छोड़ देना ('I am drink water')।"
+    },
+    "fix_rule": {
+      "en": "Always include both the matching 'be' verb and '-ing': 'She is reading a book', 'I am drinking water'.",
+      "hi": "हमेशा सही 'am/is/are' और '-ing' दोनों का प्रयोग करें: 'She is reading a book', 'I am drinking water'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं पानी पी रहा हूँ।",
+        "roman": "main paanii pii rahaa hoon.",
+        "en": "I am drinking water.",
+        "breakdown": "I + am + drinking (drink + -ing) + water"
+      },
+      {
+        "devanagari": "वह किताब पढ़ रही है।",
+        "roman": "vah kitaab padh rahii hai.",
+        "en": "She is reading a book.",
+        "breakdown": "She + is + reading (read + -ing) + a book"
+      },
+      {
+        "devanagari": "हम हिंदी सीख रहे हैं।",
+        "roman": "ham hindii siikh rahe hain.",
+        "en": "We are learning Hindi.",
+        "breakdown": "We + are + learning (learn + -ing) + Hindi"
+      }
+    ]
+  },
+  {
+    "id": "EN-LAW-10",
+    "lang": "en",
+    "category": "tense_aspect",
+    "difficulty": 2,
+    "title": {
+      "en": "Past Simple (-ed or Irregular Past, No Ergative Marker)",
+      "hi": "सामान्य भूतकाल (-ed या अनियमित रूप, कोई 'ने' चिह्न नहीं)"
+    },
+    "summary": {
+      "en": "Completed past actions use verb + -ed (regular) or the irregular past form, staying identical for every subject with no ergative marker.",
+      "hi": "पूर्ण भूतकाल में नियमित क्रिया के साथ -ed या अनियमित भूतकाल रूप लगता है; यह सभी कर्ताओं के लिए एक समान रहता है और इसमें 'ने' जैसा कोई चिह्न नहीं होता।"
+    },
+    "formula": {
+      "en": "[Any Subject] + [Verb-ed / Irregular Past] + ([Object]) | Neg: did not + [base verb]",
+      "hi": "[कोई भी कर्ता] + [क्रिया-ed / अनियमित रूप] + ([कर्म]) | नकारात्मक: did not + [मूल क्रिया]"
+    },
+    "explanation": {
+      "en": "Unlike Hindi's ergative 'ने' construction (where the verb changes to agree with the object's gender), English simple past verbs never change for subject OR object: 'I ate', 'She ate', 'They ate'. Regular verbs add '-ed' (worked, learned); common verbs are irregular (eat → ate, drink → drank, go → went, read → read).",
+      "hi": "हिंदी के 'ने' प्रयोग (जहाँ क्रिया कर्म के लिंग-वचन से बदलती है) के विपरीत, अंग्रेज़ी भूतकाल की क्रिया कर्ता या कर्म किसी के अनुसार नहीं बदलती: 'I ate', 'She ate', 'They ate'। नियमित क्रियाओं में '-ed' (worked) और अनियमित में विशेष रूप (ate, drank, went) लगता है।"
+    },
+    "common_mistake": {
+      "en": "Using the past form after 'did' ('I did not went') or adding '-ed' to irregular verbs ('He eated an apple').",
+      "hi": "'did' के बाद भूतकाल रूप रखना ('I did not went') या अनियमित क्रिया में '-ed' जोड़ना ('He eated an apple')।"
+    },
+    "fix_rule": {
+      "en": "Use the irregular past form in affirmatives ('He ate an apple') and 'did + base verb' in negatives/questions ('I did not go').",
+      "hi": "सकारात्मक वाक्य में सही भूतकाल रूप ('He ate an apple') और नकारात्मक/प्रश्न में 'did + मूल क्रिया' ('I did not go') प्रयोग करें।"
+    },
+    "examples": [
+      {
+        "devanagari": "राम ने किताब पढ़ी।",
+        "roman": "raam ne kitaab padhii.",
+        "en": "Ram read a book.",
+        "breakdown": "Ram + read (irregular past) + a book"
+      },
+      {
+        "devanagari": "मैंने सेब खाया।",
+        "roman": "mainne seb khaayaa.",
+        "en": "I ate an apple.",
+        "breakdown": "I + ate (irregular past of eat) + an apple"
+      },
+      {
+        "devanagari": "वे कल स्कूल नहीं गए।",
+        "roman": "ve kal skool nahiin gaye.",
+        "en": "They did not go to school yesterday.",
+        "breakdown": "They + did not + go (base) + to school yesterday"
+      }
+    ]
+  }
+]

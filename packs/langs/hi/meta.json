@@ -1,0 +1,13 @@
+{
+  "code": "hi",
+  "native_name": "हिन्दी",
+  "names": {
+    "en": "Hindi",
+    "hi": "हिन्दी"
+  },
+  "script": "Devanagari",
+  "direction": "ltr",
+  "word_order": "SOV",
+  "has_transliteration": true,
+  "font_family": "'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Mangal', sans-serif"
+}

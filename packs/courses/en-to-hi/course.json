@@ -1,0 +1,972 @@
+{
+  "schema_version": "1.0",
+  "id": "en-to-hi-crash-60",
+  "source_lang": "en",
+  "target_lang": "hi",
+  "audience_label": {
+    "en": "For English Speakers Learning Hindi",
+    "hi": "अंग्रेज़ी बोलने वालों के लिए हिंदी क्रैश कोर्स"
+  },
+  "title": {
+    "en": "1-Hour Hindi Crash Course (Read, Type & Speak)",
+    "hi": "1 घंटे का हिंदी क्रैश कोर्स (पढ़ें, टाइप करें और बोलें)"
+  },
+  "subtitle": {
+    "en": "Skip the textbook fluff. Decode Devanagari, type phonetically on your English keyboard, and build real Hindi sentences in 60 focused minutes.",
+    "hi": "बोरिंग किताबें छोड़ें। देवनागरी का कोड समझें, इंग्लिश कीबोर्ड से हिंदी टाइप करें और 60 मिनट में असली वाक्य बनाएं।"
+  },
+  "duration_minutes": 60,
+  "modules": [
+    {
+      "id": "mod-01-devanagari-typing",
+      "order": 1,
+      "time_range": "00–10 min",
+      "title": {
+        "en": "The 5-Minute Code of Devanagari & Phonetic Typing",
+        "hi": "देवनागरी का 5-मिनट कोड और फ़ोनेटिक टाइपिंग"
+      },
+      "goal": {
+        "en": "Understand how Devanagari letters hang from the top bar, how vowel signs (matras) snap onto consonants, and type your first 6 real Hindi words on a standard English keyboard.",
+        "hi": "शिरोरेखा और मात्राओं का तर्क समझें और अपने सामान्य इंग्लिश कीबोर्ड से पहले 6 असली हिंदी शब्द टाइप करें।"
+      },
+      "related_laws": [],
+      "key_concepts": [
+        {
+          "heading": "The Clothesline Rule (Shirorekha / शिरोरेखा)",
+          "body": "Look at any Hindi word and you will see a horizontal line running across the top. That is the Shirorekha ('head-line'). Think of it like a clothesline: every letter hangs down from it, and each continuous bar marks one complete word. Unlike English, Hindi is 100% phonetic—what you see is what you pronounce, with no silent 'k' in 'knight' or weird 'ough' traps.",
+          "examples": [
+            {
+              "devanagari": "नमस्ते",
+              "roman": "namaste",
+              "english": "Hello / Respectful greeting",
+              "note": "One unbroken top bar = one word."
+            },
+            {
+              "devanagari": "भारत",
+              "roman": "bharat",
+              "english": "India",
+              "note": "Three crisp syllables hanging from the line: भा + र + त."
+            }
+          ]
+        },
+        {
+          "heading": "The Built-In 'a' (Inherent Schwa)",
+          "body": "Every Hindi consonant comes pre-loaded with a short 'a' sound (like the 'u' in 'but'). So क isn't just 'k'—it is 'ka'. When a consonant sits at the very end of a word, modern spoken Hindi usually drops that final 'a': कमल is spelled ka-ma-la, but spoken as 'kamal'. To kill the built-in 'a' in the middle of a word and glue two consonants together, Hindi uses a half-letter (like स् + त = स्त in नमस्ते).",
+          "examples": [
+            {
+              "devanagari": "कमल",
+              "roman": "kamal",
+              "english": "Lotus",
+              "note": "क (ka) + म (ma) + ल (l) — no extra vowel marks needed!"
+            },
+            {
+              "devanagari": "घर",
+              "roman": "ghar",
+              "english": "Home / House",
+              "note": "घ (gha) + र (r) — final 'a' is silent in natural speech."
+            }
+          ]
+        },
+        {
+          "heading": "Snap-On Vowels (Matras / मात्राएँ)",
+          "body": "Independent vowels (अ, आ, इ, ई...) only appear when a vowel starts a word or stands alone. When a vowel comes AFTER a consonant, it shrinks into a snap-on attachment called a matra (मात्रा) that hooks onto the right, left, top, or bottom of the consonant. Master the 10 matras and you have unlocked 95% of reading Hindi.",
+          "examples": [
+            {
+              "devanagari": "का / कि / की",
+              "roman": "kaa / ki / kee",
+              "english": "k + aa / k + short i / k + long ee",
+              "note": "Notice ि (short i) wraps BEFORE the consonant, while ी (long ee) wraps AFTER it."
+            },
+            {
+              "devanagari": "पानी",
+              "roman": "paani",
+              "english": "Water",
+              "note": "प + ा (paa) + न + ी (nee) = पानी."
+            }
+          ]
+        },
+        {
+          "heading": "Phonetic Typing on Your English Keyboard",
+          "body": "You do NOT need a Hindi keyboard sticker layout. LinguaLaw's phonetic engine converts English letters into Devanagari as you type! Use double letters for long vowels (`aa`, `ee`/`ii`, `oo`/`uu`), add `h` for breathy (aspirated) consonants (`kh`, `gh`, `ch`, `th`, `dh`, `ph`, `bh`), and type naturally just like texting.",
+          "examples": [
+            {
+              "devanagari": "चाय",
+              "roman": "chai",
+              "english": "Tea",
+              "note": "Type 'chai' or 'chaay' -> चाय."
+            },
+            {
+              "devanagari": "धन्यवाद",
+              "roman": "dhanyavaad",
+              "english": "Thank you",
+              "note": "'dh' gives breathy ध, 'ny' creates the half-न + य (न्य)."
+            }
+          ]
+        }
+      ],
+      "matra_table": [
+        { "vowel": "अ", "matra": "(inherent)", "with_k": "क", "roman": "a / ka", "sound_guide": "Short 'u' as in 'but'" },
+        { "vowel": "आ", "matra": "ा", "with_k": "का", "roman": "aa / kaa", "sound_guide": "Long 'a' as in 'father'" },
+        { "vowel": "इ", "matra": "ि", "with_k": "कि", "roman": "i / ki", "sound_guide": "Short 'i' as in 'bit' (hooks on left)" },
+        { "vowel": "ई", "matra": "ी", "with_k": "की", "roman": "ee / kee", "sound_guide": "Long 'ee' as in 'feet' (hooks on right)" },
+        { "vowel": "उ", "matra": "ु", "with_k": "कु", "roman": "u / ku", "sound_guide": "Short 'u' as in 'put' (curl left underneath)" },
+        { "vowel": "ऊ", "matra": "ू", "with_k": "कू", "roman": "oo / koo", "sound_guide": "Long 'oo' as in 'boot' (curl right underneath)" },
+        { "vowel": "ए", "matra": "े", "with_k": "के", "roman": "e / ke", "sound_guide": "Long 'ay' as in 'day' (one horn on top)" },
+        { "vowel": "ऐ", "matra": "ै", "with_k": "कै", "roman": "ai / kai", "sound_guide": "Short 'a' as in 'cat' or 'air' (two horns on top)" },
+        { "vowel": "ओ", "matra": "ो", "with_k": "को", "roman": "o / ko", "sound_guide": "Long 'o' as in 'go' (stick + one horn)" },
+        { "vowel": "औ", "matra": "ौ", "with_k": "कौ", "roman": "au / kau", "sound_guide": "'aw' as in 'saw' (stick + two horns)" },
+        { "vowel": "अं", "matra": "ं", "with_k": "कं", "roman": "an / kan", "sound_guide": "Nasal dot (Anusvara) — like 'n' or 'm'" }
+      ],
+      "quick_reference": [
+        { "devanagari": "अ (inherent)", "roman": "a", "english": "Built-in short 'u' (but)", "note": "क = ka (no mark needed)" },
+        { "devanagari": "आ / ा", "roman": "aa", "english": "Long 'a' (father)", "note": "क + ा = का (kaa)" },
+        { "devanagari": "इ / ि", "roman": "i", "english": "Short 'i' (sit)", "note": "क + ि = कि (ki) — attaches on left" },
+        { "devanagari": "ई / ी", "roman": "ee / ii", "english": "Long 'ee' (see)", "note": "क + ी = की (kee) — attaches on right" },
+        { "devanagari": "उ / ु", "roman": "u", "english": "Short 'u' (put)", "note": "क + ु = कु (ku) — hooks under" },
+        { "devanagari": "ऊ / ू", "roman": "oo / uu", "english": "Long 'oo' (moon)", "note": "क + ू = कू (koo) — hooks under" },
+        { "devanagari": "ए / े", "roman": "e", "english": "'ay' (say)", "note": "क + े = के (ke) — 1 flag on top" },
+        { "devanagari": "ऐ / ै", "roman": "ai", "english": "'a' (hat/air)", "note": "क + ै = कै (kai) — 2 flags on top" },
+        { "devanagari": "ओ / ो", "roman": "o", "english": "'o' (go)", "note": "क + ो = को (ko) — stick + 1 flag" },
+        { "devanagari": "औ / ौ", "roman": "au", "english": "'aw' (law)", "note": "क + ौ = कौ (kau) — stick + 2 flags" }
+      ],
+      "typing_drills": [
+        {
+          "prompt_en": "Type the universal respectful Hindi greeting ('Hello')",
+          "expected_roman": "namaste",
+          "expected_devanagari": "नमस्ते",
+          "hint": "na-ma-ste (notice how 'st' fuses into स्त and 'e' adds े on top)"
+        },
+        {
+          "prompt_en": "Type 'water'",
+          "expected_roman": "paani",
+          "expected_devanagari": "पानी",
+          "hint": "Use 'aa' for the long ा matra on प, and 'i'/'ee' for नी"
+        },
+        {
+          "prompt_en": "Type 'tea'",
+          "expected_roman": "chai",
+          "expected_devanagari": "चाय",
+          "hint": "Sounds like 'chaa-y' — type 'chai' or 'chaay'"
+        },
+        {
+          "prompt_en": "Type 'Hindi'",
+          "expected_roman": "hindi",
+          "expected_devanagari": "हिंदी",
+          "hint": "Short 'i' on ह (हि), nasal dot ं, long 'ee' on द (दी)"
+        },
+        {
+          "prompt_en": "Type 'India' (its Hindi name)",
+          "expected_roman": "bharat",
+          "expected_devanagari": "भारत",
+          "hint": "'bh' makes breathy भ; 'bharat' or 'bhaarat'"
+        },
+        {
+          "prompt_en": "Type 'thank you'",
+          "expected_roman": "dhanyavaad",
+          "expected_devanagari": "धन्यवाद",
+          "hint": "dha-nya-vaad — break it into 3 clean chunks"
+        }
+      ]
+    },
+    {
+      "id": "mod-02-sov-helpers",
+      "order": 2,
+      "time_range": "10–20 min",
+      "title": {
+        "en": "Flipping Your Brain — SOV Order & The 4 Magic Helpers (हूँ/है/हैं/हो)",
+        "hi": "वाक्य का क्रम बदलें — SOV नियम और 4 जादुई सहायक क्रियाएँ (हूँ/है/हैं/हो)"
+      },
+      "goal": {
+        "en": "Switch from English SVO to Hindi SOV word order and pair all 7 core pronouns with the exact right form of 'to be' (हूँ, है, हैं, हो).",
+        "hi": "अंग्रेज़ी के SVO क्रम से हिंदी के SOV क्रम में ढलें और सभी 7 मुख्य सर्वनामों को हूँ, है, हैं, हो के साथ सही जोड़ें।"
+      },
+      "related_laws": [
+        "HI-LAW-01",
+        "HI-LAW-02"
+      ],
+      "key_concepts": [
+        {
+          "heading": "Yoda Order: Put the Verb LAST (SOV)",
+          "body": "English uses Subject–Verb–Object ('I drink water'). Hindi ALWAYS throws the action to the very end: Subject–Object–Verb ('I water drink'). Once you adopt this one mental flip, every Hindi sentence clicks into place.",
+          "examples": [
+            {
+              "devanagari": "मैं पानी पीता हूँ।",
+              "roman": "main paani peeta hoon.",
+              "english": "I drink water. (lit. 'I water drink am')",
+              "note": "मैं (I) + पानी (water) + पीता हूँ (drink) — verb sits at the end!"
+            },
+            {
+              "devanagari": "मैं हिंदी सीखता हूँ।",
+              "roman": "main hindi seekhta hoon.",
+              "english": "I learn Hindi. (lit. 'I Hindi learn am')",
+              "note": "Notice the vertical bar '।' (poorna viram) is Hindi's period (full stop)."
+            }
+          ]
+        },
+        {
+          "heading": "The 4 Magic Helpers (Forms of 'To Be')",
+          "body": "Almost every present-tense Hindi sentence ends with one of 4 tiny helper words—the verb होना ('to be'). They lock onto the subject like magnets: मैं -> हूँ (am), यह/वह -> है (is), तुम -> हो (are, casual), and हम/वे/आप -> हैं (are, plural OR respectful). Notice the nasal dot (ं) on हैं!",
+          "examples": [
+            {
+              "devanagari": "मैं तैयार हूँ।",
+              "roman": "main taiyaar hoon.",
+              "english": "I am ready.",
+              "note": "मैं ALWAYS ends with हूँ."
+            },
+            {
+              "devanagari": "यह चाय गरम है।",
+              "roman": "yah chai garam hai.",
+              "english": "This tea is hot.",
+              "note": "Singular thing/person -> है (no nasal dot)."
+            },
+            {
+              "devanagari": "आप बहुत अच्छे हैं।",
+              "roman": "aap bahut achhe hain.",
+              "english": "You are very kind/good.",
+              "note": "आप (respectful 'you') ALWAYS takes plural हैं!"
+            }
+          ]
+        },
+        {
+          "heading": "Your 7 Core Pronouns",
+          "body": "Memorize just 7 words and you can talk about anyone: मैं (I), तुम (you - friends/peers), आप (you - polite/formal), यह (this / he / she - nearby), वह (that / he / she - over there), हम (we), and वे (they). Bonus: Hindi does NOT have separate words for 'he' vs 'she'—यह and वह work for both!",
+          "examples": [
+            {
+              "devanagari": "हम दोस्त हैं।",
+              "roman": "hum dost hain.",
+              "english": "We are friends.",
+              "note": "हम (we) + दोस्त (friends) + हैं (are)."
+            },
+            {
+              "devanagari": "वह मेरा भाई है।",
+              "roman": "vah mera bhai hai.",
+              "english": "He is my brother.",
+              "note": "Spoken Hindi often pronounces वह as 'woh' and यह as 'yeh'."
+            }
+          ]
+        }
+      ],
+      "quick_reference": [
+        { "devanagari": "मैं ... हूँ", "roman": "main ... hoon", "english": "I am ...", "note": "Exclusive pair: मैं always takes हूँ" },
+        { "devanagari": "तुम ... हो", "roman": "tum ... ho", "english": "You are ... (friendly)", "note": "Exclusive pair: तुम always takes हो" },
+        { "devanagari": "आप ... हैं", "roman": "aap ... hain", "english": "You are ... (polite/respectful)", "note": "Respect uses plural हैं" },
+        { "devanagari": "यह ... है", "roman": "yah ... hai", "english": "This / He / She is ... (near)", "note": "Spoken as 'yeh hai'" },
+        { "devanagari": "वह ... है", "roman": "vah ... hai", "english": "That / He / She is ... (far)", "note": "Spoken as 'woh hai'" },
+        { "devanagari": "हम ... हैं", "roman": "hum ... hain", "english": "We are ...", "note": "Plural -> हैं" },
+        { "devanagari": "वे ... हैं", "roman": "ve ... hain", "english": "They are ...", "note": "Plural (also spoken as 'woh hain')" }
+      ],
+      "typing_drills": [
+        {
+          "prompt_en": "Type: 'I am ready.'",
+          "expected_roman": "main taiyaar hoon",
+          "expected_devanagari": "मैं तैयार हूँ",
+          "hint": "SOV order: I (main) + ready (taiyaar) + am (hoon)"
+        },
+        {
+          "prompt_en": "Type: 'We are friends.'",
+          "expected_roman": "hum dost hain",
+          "expected_devanagari": "हम दोस्त हैं",
+          "hint": "hum + dost + hain (plural helper with nasal dot)"
+        },
+        {
+          "prompt_en": "Type: 'This tea is hot.'",
+          "expected_roman": "yah chai garam hai",
+          "expected_devanagari": "यह चाय गरम है",
+          "hint": "This (yah) + tea (chai) + hot (garam) + is (hai)"
+        },
+        {
+          "prompt_en": "Type: 'You are my friend.' (friendly 'tum')",
+          "expected_roman": "tum mere dost ho",
+          "expected_devanagari": "तुम मेरे दोस्त हो",
+          "hint": "tum ALWAYS pairs with ho at the end"
+        },
+        {
+          "prompt_en": "Type: 'I am a student.'",
+          "expected_roman": "main chhatra hoon",
+          "expected_devanagari": "मैं छात्र हूँ",
+          "hint": "main + chhatra (student) + hoon"
+        }
+      ]
+    },
+    {
+      "id": "mod-03-survival-respect",
+      "order": 3,
+      "time_range": "20–30 min",
+      "title": {
+        "en": "Survival Phrases, Respect Levels (तू/तुम/आप) & Asking Anything",
+        "hi": "ज़रूरी बोलचाल, सम्मान के स्तर (तू/तुम/आप) और सवाल पूछना"
+      },
+      "goal": {
+        "en": "Navigate real-world situations immediately—greet anyone politely, avoid social faux pas with तू/तुम/आप, and ask 'what, where, how much, why' on the spot.",
+        "hi": "तुरंत असली बातचीत करें—तू/तुम/आप का सही चुनाव करें और कीमत, रास्ता, मदद या भोजन के बारे में पूछें।"
+      },
+      "related_laws": [
+        "HI-LAW-10",
+        "HI-LAW-11"
+      ],
+      "key_concepts": [
+        {
+          "heading": "The 3 Tiers of 'You': तू vs तुम vs आप",
+          "body": "Hindi encodes relationship warmth and respect right into the word 'you'. When in doubt, ALWAYS use आप (aap)—it makes you sound polite, educated, and respectful to strangers, elders, shopkeepers, and coworkers. Use तुम (tum) with close friends your age or younger people. Save तू (too) for tiny kids, prayers, or very intimate best friends (using तू with a stranger sounds rude!).",
+          "examples": [
+            {
+              "devanagari": "आप कैसे हैं?",
+              "roman": "aap kaise hain?",
+              "english": "How are you? (polite — safe for everyone)",
+              "note": "To a woman politely, say आप कैसी हैं? (aap kaisi hain?)."
+            },
+            {
+              "devanagari": "तुम कैसे हो?",
+              "roman": "tum kaise ho?",
+              "english": "How are you? (casual — to a friend)",
+              "note": "Notice तुम switches the ending from हैं to हो."
+            }
+          ]
+        },
+        {
+          "heading": "The K-Word Question Cheat Code (क-Words)",
+          "body": "English has W-words (What, Where, When, Why, Who). Hindi has K-words—every single question word starts with क (k): क्या (what), कहाँ (where), कब (when), क्यों (why), कौन (who), कैसे (how), कितना (how much). Even better: for Yes/No questions, just drop क्या at the very start of any statement!",
+          "examples": [
+            {
+              "devanagari": "यह कितने का है?",
+              "roman": "yah kitne ka hai?",
+              "english": "How much is this?",
+              "note": "Essential market/shop phrase — literally 'This of-how-much is?'"
+            },
+            {
+              "devanagari": "क्या आप अंग्रेज़ी बोलते हैं?",
+              "roman": "kya aap angrezi bolte hain?",
+              "english": "Do you speak English?",
+              "note": "Start a statement with क्या to turn it into a Yes/No question!"
+            }
+          ]
+        },
+        {
+          "heading": "Instant Survival Toolkit (Politeness & Rescue Phrases)",
+          "body": "Add जी (ji) after a name, 'yes' (हाँ जी), or 'no' (नहीं जी) to instantly level up politeness. Memorize the two rescue phrases below—they will save you in every real conversation when a native speaker talks too fast.",
+          "examples": [
+            {
+              "devanagari": "कृपया धीरे बोलिए।",
+              "roman": "kripaya dheere boliye.",
+              "english": "Please speak slowly.",
+              "note": "Ending a verb in -इए (-iye) makes a super polite request."
+            },
+            {
+              "devanagari": "मुझे समझ नहीं आया।",
+              "roman": "mujhe samajh nahin aaya.",
+              "english": "I didn't understand.",
+              "note": "Literally: 'To me, understanding did not come.'"
+            }
+          ]
+        }
+      ],
+      "quick_reference": [
+        { "devanagari": "नमस्ते / नमस्कार", "roman": "namaste / namaskaar", "english": "Hello / Goodbye", "note": "Works morning, noon, and night" },
+        { "devanagari": "आप कैसे हैं?", "roman": "aap kaise hain?", "english": "How are you? (polite)", "note": "Reply: मैं ठीक हूँ (main theek hoon)" },
+        { "devanagari": "यह कितने का है?", "roman": "yah kitne ka hai?", "english": "How much does this cost?", "note": "Point at any item and ask" },
+        { "devanagari": "बाथरूम कहाँ है?", "roman": "bathroom kahaan hai?", "english": "Where is the bathroom?", "note": "Swap 'bathroom' for 'station', 'hotel', etc." },
+        { "devanagari": "मुझे पानी चाहिए।", "roman": "mujhe paani chahiye.", "english": "I need/want water.", "note": "मुझे [noun] चाहिए = 'I want/need [noun]'" },
+        { "devanagari": "माफ़ कीजिए", "roman": "maaf kijiye", "english": "Excuse me / I'm sorry", "note": "Polite way to get attention or apologize" },
+        { "devanagari": "कृपया धीरे बोलिए।", "roman": "kripaya dheere boliye.", "english": "Please speak slowly.", "note": "Your #1 conversation lifesaver" },
+        { "devanagari": "मुझे समझ नहीं आया।", "roman": "mujhe samajh nahin aaya.", "english": "I didn't understand.", "note": "Natural, everyday phrasing" },
+        { "devanagari": "मदद कीजिए!", "roman": "madad kijiye!", "english": "Please help!", "note": "Emergency phrase" },
+        { "devanagari": "क्या / कहाँ / कब / क्यों / कौन", "roman": "kya / kahaan / kab / kyon / kaun", "english": "What / Where / When / Why / Who", "note": "All Hindi question words start with क" }
+      ],
+      "typing_drills": [
+        {
+          "prompt_en": "Type: 'How are you?' (polite)",
+          "expected_roman": "aap kaise hain",
+          "expected_devanagari": "आप कैसे हैं",
+          "hint": "aap + kaise + hain"
+        },
+        {
+          "prompt_en": "Type: 'I am fine.'",
+          "expected_roman": "main theek hoon",
+          "expected_devanagari": "मैं ठीक हूँ",
+          "hint": "main + theek + hoon"
+        },
+        {
+          "prompt_en": "Type: 'How much is this?'",
+          "expected_roman": "yah kitne ka hai",
+          "expected_devanagari": "यह कितने का है",
+          "hint": "yah + kitne + ka + hai"
+        },
+        {
+          "prompt_en": "Type: 'Please speak slowly.'",
+          "expected_roman": "kripaya dheere boliye",
+          "expected_devanagari": "कृपया धीरे बोलिए",
+          "hint": "kripaya + dheere + boliye"
+        },
+        {
+          "prompt_en": "Type: 'I need water.'",
+          "expected_roman": "mujhe paani chahiye",
+          "expected_devanagari": "मुझे पानी चाहिए",
+          "hint": "mujhe (to me) + paani (water) + chahiye (needed)"
+        }
+      ]
+    },
+    {
+      "id": "mod-04-action-engine",
+      "order": 4,
+      "time_range": "30–40 min",
+      "title": {
+        "en": "Action Engine — Present Habitual (-ता/-ती/-ते) & Continuous (रहा/रही/रहे)",
+        "hi": "क्रिया इंजन — सामान्य वर्तमान (-ता/-ती/-ते) और निरंतर काल (रहा/रही/रहे)"
+      },
+      "goal": {
+        "en": "Take 15 high-power verb stems and plug them into two universal formulas to express both habits ('I speak Hindi') and right-now actions ('I am learning Hindi').",
+        "hi": "15 सबसे उपयोगी क्रिया धातुओं को दो आसान फ़ॉर्मूलों में रखकर आदत ('बोलता हूँ') और चल रहे काम ('सीख रहा हूँ') के वाक्य बनाएं।"
+      },
+      "related_laws": [
+        "HI-LAW-03",
+        "HI-LAW-04",
+        "HI-LAW-05"
+      ],
+      "key_concepts": [
+        {
+          "heading": "Step 1: Strip -ना to Get the Verb Stem",
+          "body": "Every dictionary verb in Hindi ends in -ना (-na): खाना (to eat), पीना (to drink), बोलना (to speak), सीखना (to learn). Chop off -ना and you get the raw verb stem: खा, पी, बोल, सीख. That stem is your LEGO brick—now snap endings onto it!",
+          "examples": [
+            {
+              "devanagari": "बोलना → बोल",
+              "roman": "bolna → bol",
+              "english": "to speak → speak (stem)",
+              "note": "Drop -ना and you are ready to conjugate."
+            },
+            {
+              "devanagari": "सीखना → सीख",
+              "roman": "seekhna → seekh",
+              "english": "to learn → learn (stem)",
+              "note": "Works for virtually every verb in Hindi!"
+            }
+          ]
+        },
+        {
+          "heading": "Formula A: Present Habitual (STEM + ता / ती / ते + हूँ/है/हैं/हो)",
+          "body": "Use this for routines, facts, and likes ('I drink chai', 'She speaks Hindi'). The ending matches the gender & number of the speaker/subject: -ता (-taa) for masculine singular, -ती (-tee) for feminine (singular or plural), and -ते (-te) for masculine plural or respectful आप.",
+          "examples": [
+            {
+              "devanagari": "मैं हिंदी बोलता हूँ।",
+              "roman": "main hindi bolta hoon.",
+              "english": "I speak Hindi. (male speaker)",
+              "note": "बोल + ता + हूँ. A female speaker says: मैं हिंदी बोलती हूँ।"
+            },
+            {
+              "devanagari": "वे चाय पीते हैं।",
+              "roman": "ve chai peete hain.",
+              "english": "They drink tea.",
+              "note": "पी + ते + हैं (plural/mixed group uses -ते)."
+            }
+          ]
+        },
+        {
+          "heading": "Formula B: Happening Right Now (STEM + रहा / रही / रहे + हूँ/है/हैं/हो)",
+          "body": "Want to say '-ing' ('I am eating', 'We are going')? Just put the bare stem followed by रहा (masc. sg.), रही (fem.), or रहे (masc. pl. / आप), and finish with your magic helper! Zero stem changes needed.",
+          "examples": [
+            {
+              "devanagari": "मैं हिंदी सीख रहा हूँ।",
+              "roman": "main hindi seekh raha hoon.",
+              "english": "I am learning Hindi. (male speaker)",
+              "note": "Female speaker: मैं हिंदी सीख रही हूँ। (main hindi seekh rahi hoon.)"
+            },
+            {
+              "devanagari": "हम खाना खा रहे हैं।",
+              "roman": "hum khaana kha rahe hain.",
+              "english": "We are eating food.",
+              "note": "खा (eat) + रहे (pl. -ing) + हैं (are)."
+            }
+          ]
+        }
+      ],
+      "quick_reference": [
+        { "devanagari": "खा (खाना)", "roman": "kha (khaana)", "english": "eat", "note": "खाता हूँ / खा रहा हूँ" },
+        { "devanagari": "पी (पीना)", "roman": "pee (peena)", "english": "drink", "note": "पीता हूँ / पी रहा हूँ" },
+        { "devanagari": "जा (जाना)", "roman": "jaa (jaana)", "english": "go", "note": "जाता हूँ / जा रहा हूँ" },
+        { "devanagari": "आ (आना)", "roman": "aa (aana)", "english": "come", "note": "आता हूँ / आ रहा हूँ" },
+        { "devanagari": "बोल (बोलना)", "roman": "bol (bolna)", "english": "speak / say", "note": "बोलता हूँ / बोल रहा हूँ" },
+        { "devanagari": "सीख (सीखना)", "roman": "seekh (seekhna)", "english": "learn", "note": "सीखता हूँ / सीख रहा हूँ" },
+        { "devanagari": "कर (करना)", "roman": "kar (karna)", "english": "do / make", "note": "काम करता हूँ (I work)" },
+        { "devanagari": "देख (देखना)", "roman": "dekh (dekhna)", "english": "see / watch", "note": "फ़िल्म देख रहा हूँ" },
+        { "devanagari": "सुन (सुनना)", "roman": "sun (sunna)", "english": "listen / hear", "note": "संगीत सुनता हूँ" },
+        { "devanagari": "चाह (चाहना)", "roman": "chaah (chaahna)", "english": "want / love", "note": "मैं जाना चाहता हूँ (I want to go)" },
+        { "devanagari": "समझ (समझना)", "roman": "samajh (samajhna)", "english": "understand", "note": "मैं समझता हूँ (I understand)" },
+        { "devanagari": "लिख (लिखना)", "roman": "likh (likhna)", "english": "write", "note": "मैं लिख रहा हूँ" },
+        { "devanagari": "पढ़ (पढ़ना)", "roman": "padh (padhna)", "english": "read / study", "note": "किताब पढ़ती हूँ" },
+        { "devanagari": "दे (देना)", "roman": "de (dena)", "english": "give", "note": "देता हूँ / दे रहा हूँ" },
+        { "devanagari": "ले (लेना)", "roman": "le (lena)", "english": "take", "note": "लेता हूँ / ले रहा हूँ" }
+      ],
+      "typing_drills": [
+        {
+          "prompt_en": "Type: 'I drink water.' (male speaker)",
+          "expected_roman": "main paani peeta hoon",
+          "expected_devanagari": "मैं पानी पीता हूँ",
+          "hint": "Stem पी + ता + हूँ"
+        },
+        {
+          "prompt_en": "Type: 'I am learning Hindi.' (male speaker)",
+          "expected_roman": "main hindi seekh raha hoon",
+          "expected_devanagari": "मैं हिंदी सीख रहा हूँ",
+          "hint": "Stem सीख + रहा + हूँ"
+        },
+        {
+          "prompt_en": "Type: 'She is reading a book.'",
+          "expected_roman": "vah kitaab padh rahi hai",
+          "expected_devanagari": "वह किताब पढ़ रही है",
+          "hint": "vah + kitaab + padh + rahi + hai"
+        },
+        {
+          "prompt_en": "Type: 'We are going home.'",
+          "expected_roman": "hum ghar jaa rahe hain",
+          "expected_devanagari": "हम घर जा रहे हैं",
+          "hint": "hum + ghar + jaa + rahe + hain"
+        },
+        {
+          "prompt_en": "Type: 'I understand.' (female speaker)",
+          "expected_roman": "main samajhti hoon",
+          "expected_devanagari": "मैं समझती हूँ",
+          "hint": "Stem समझ + ती + हूँ"
+        }
+      ]
+    },
+    {
+      "id": "mod-05-glue-words",
+      "order": 5,
+      "time_range": "40–50 min",
+      "title": {
+        "en": "Glue Words — Postpositions (में/पर/से/को/का-के-की) & Negation (नहीं)",
+        "hi": "जोड़ने वाले शब्द — परसर्ग (में/पर/से/को/का-के-की) और नकारात्मक (नहीं)"
+      },
+      "goal": {
+        "en": "Connect nouns with location, direction, and possession using Hindi postpositions, handle the simple oblique noun shift, and negate any sentence instantly with नहीं.",
+        "hi": "परसर्गों (में, पर, से, को, का/के/की) से स्थान, दिशा और संबंध बताएं और नहीं लगाकर किसी भी वाक्य को नकारात्मक बनाएं।"
+      },
+      "related_laws": [
+        "HI-LAW-06",
+        "HI-LAW-07",
+        "HI-LAW-09",
+        "HI-LAW-12"
+      ],
+      "key_concepts": [
+        {
+          "heading": "Post-It Notes After the Noun (Postpositions)",
+          "body": "English uses PRE-positions ('in the house', 'on the table', 'from India'). Hindi flips them into POST-positions that stick AFTER the noun: 'house in' (घर में), 'table on' (मेज़ पर), 'India from' (भारत से). Learn 5 core glue words—में (in), पर (on/at), से (from/with/by), को (to/for), and का/के/की (of/'s)—and your sentences jump from toddler-level to fluent.",
+          "examples": [
+            {
+              "devanagari": "मैं दिल्ली में रहता हूँ।",
+              "roman": "main dilli mein rahta hoon.",
+              "english": "I live in Delhi.",
+              "note": "दिल्ली + में = 'in Delhi'."
+            },
+            {
+              "devanagari": "किताब मेज़ पर है।",
+              "roman": "kitaab mez par hai.",
+              "english": "The book is on the table.",
+              "note": "मेज़ + पर = 'on the table'."
+            }
+          ]
+        },
+        {
+          "heading": "The Oblique Shift (One Tiny Vowel Tweak)",
+          "body": "Whenever a masculine noun ending in -आ (-aa) sits right before a postposition, that -आ shifts to -ए (-e): कमरा (room) → कमरे में (in the room); लड़का (boy) → लड़के को (to the boy). Pronouns also get sleek oblique forms before को: मैं + को → मुझे (to me), आप + को → आपको (to you).",
+          "examples": [
+            {
+              "devanagari": "कमरे में चाय है।",
+              "roman": "kamre mein chai hai.",
+              "english": "There is tea in the room.",
+              "note": "कमरा becomes कमरे because में follows right after it!"
+            },
+            {
+              "devanagari": "लड़के से पूछो।",
+              "roman": "ladke se poocho.",
+              "english": "Ask the boy.",
+              "note": "लड़का → लड़के before से."
+            }
+          ]
+        },
+        {
+          "heading": "Possession: का / के / की and मेरा / मेरी / मेरे",
+          "body": "In Hindi, 'my' (मेरा/मेरी/मेरे) and 'of' (का/के/की) agree with the THING OWNED—NOT the owner! If the owned thing is masculine singular (नाम, name), use मेरा / का. If feminine (किताब, book), use मेरी / की. If masculine plural or oblique (दोस्त, friends), use मेरे / के.",
+          "examples": [
+            {
+              "devanagari": "मेरा नाम अमन है।",
+              "roman": "mera naam aman hai.",
+              "english": "My name is Aman.",
+              "note": "नाम (name) is masculine singular -> मेरा (even if the speaker is female!)."
+            },
+            {
+              "devanagari": "यह मेरी किताब है।",
+              "roman": "yah meri kitaab hai.",
+              "english": "This is my book.",
+              "note": "किताब (book) is feminine -> मेरी (even if the speaker is male!)."
+            }
+          ]
+        },
+        {
+          "heading": "The Brake Pedal: Drop नहीं Right Before the Verb",
+          "body": "Negating a sentence in Hindi is effortless: drop नहीं (nahin) right before the verb. Bonus native shortcut: in present habitual negative sentences, speakers often drop the final हूँ/है/हैं ('मैं चाय नहीं पीता'). Keep it or drop it—both are understood!",
+          "examples": [
+            {
+              "devanagari": "मैं कॉफ़ी नहीं पीता।",
+              "roman": "main coffee nahin peeta.",
+              "english": "I don't drink coffee.",
+              "note": "नहीं sits directly before पीता; हूँ is optional in negatives."
+            },
+            {
+              "devanagari": "मैं वहाँ नहीं जा रहा हूँ।",
+              "roman": "main vahaan nahin jaa raha hoon.",
+              "english": "I am not going there.",
+              "note": "नहीं sits right in front of the verb phrase जा रहा हूँ."
+            }
+          ]
+        }
+      ],
+      "quick_reference": [
+        { "devanagari": "में", "roman": "mein", "english": "in / inside", "note": "घर में (in the house)" },
+        { "devanagari": "पर", "roman": "par", "english": "on / at", "note": "मेज़ पर (on the table)" },
+        { "devanagari": "से", "roman": "se", "english": "from / with / by", "note": "अमेरिका से (from America)" },
+        { "devanagari": "को", "roman": "ko", "english": "to / for (direction or object)", "note": "दोस्त को (to the friend)" },
+        { "devanagari": "का / के / की", "roman": "ka / ke / ki", "english": "of / 's (possessive)", "note": "Matches the owned noun's gender/number" },
+        { "devanagari": "मेरा / मेरी / मेरे", "roman": "mera / meri / mere", "english": "my", "note": "मेरा नाम / मेरी किताब / मेरे दोस्त" },
+        { "devanagari": "आपका / आपकी / आपके", "roman": "aapka / aapki / aapke", "english": "your (polite)", "note": "आपका नाम क्या है? (What is your name?)" },
+        { "devanagari": "नहीं", "roman": "nahin", "english": "no / not", "note": "Goes right before the verb" }
+      ],
+      "typing_drills": [
+        {
+          "prompt_en": "Type: 'What is your name?' (polite)",
+          "expected_roman": "aapka naam kya hai",
+          "expected_devanagari": "आपका नाम क्या है",
+          "hint": "नाम is masculine -> आपका + नाम + क्या + है"
+        },
+        {
+          "prompt_en": "Type: 'This is my book.'",
+          "expected_roman": "yah meri kitaab hai",
+          "expected_devanagari": "यह मेरी किताब है",
+          "hint": "किताब is feminine -> मेरी"
+        },
+        {
+          "prompt_en": "Type: 'I live in India.' (male speaker)",
+          "expected_roman": "main bharat mein rahta hoon",
+          "expected_devanagari": "मैं भारत में रहता हूँ",
+          "hint": "भारत + में (postposition AFTER noun) + रहता हूँ"
+        },
+        {
+          "prompt_en": "Type: 'I don't drink coffee.' (male speaker)",
+          "expected_roman": "main coffee nahin peeta",
+          "expected_devanagari": "मैं कॉफ़ी नहीं पीता",
+          "hint": "Put नहीं right before पीता"
+        },
+        {
+          "prompt_en": "Type: 'The book is on the table.'",
+          "expected_roman": "kitaab mez par hai",
+          "expected_devanagari": "किताब मेज़ पर है",
+          "hint": "मेज़ + पर (on the table) + है"
+        }
+      ]
+    },
+    {
+      "id": "mod-06-conversation-sprint",
+      "order": 6,
+      "time_range": "50–60 min",
+      "title": {
+        "en": "Real Conversation Sprint & Self-Check Challenge",
+        "hi": "असली बातचीत स्प्रिंट और फाइनल चैलेंज"
+      },
+      "goal": {
+        "en": "Put all 50 minutes together: read and break down two real-world dialogues, then crush the 5-sentence typing & grammar challenge in the Sentence Engine.",
+        "hi": "पिछले 50 मिनट का पूरा अभ्यास करें: दो असली संवाद पढ़ें और सेंटेंस इंजन में 5 वाक्यों का फाइनल चैलेंज पूरा करें।"
+      },
+      "related_laws": [
+        "HI-LAW-01",
+        "HI-LAW-02",
+        "HI-LAW-03",
+        "HI-LAW-04",
+        "HI-LAW-06",
+        "HI-LAW-07",
+        "HI-LAW-10",
+        "HI-LAW-11"
+      ],
+      "key_concepts": [
+        {
+          "heading": "Dialogue 1: Ordering Chai & Samosa at a Street Stall",
+          "body": "Read this out loud! Notice how polite भैया (bhaiya, 'brother' — friendly way to address a vendor), चाहिए (need/want), and कितने का (how much) combine with zero textbook stiffness.",
+          "examples": [
+            {
+              "devanagari": "ग्राहक: नमस्ते भैया! एक गरम चाय और दो समोसे चाहिए।",
+              "roman": "Grahak: Namaste bhaiya! Ek garam chai aur do samose chahiye.",
+              "english": "Customer: Hello brother! I'd like one hot chai and two samosas.",
+              "note": "एक (1), दो (2), और (and), चाहिए (want/need)."
+            },
+            {
+              "devanagari": "दुकानदार: जी, अभी देता हूँ। क्या चीनी कम चाहिए?",
+              "roman": "Dukaandaar: Ji, abhi deta hoon. Kya cheeni kam chahiye?",
+              "english": "Vendor: Sure, giving it right now. Do you want less sugar?",
+              "note": "अभी (right now), चीनी (sugar), कम (less)."
+            },
+            {
+              "devanagari": "ग्राहक: हाँ जी, कम चीनी। यह कितने का है?",
+              "roman": "Grahak: Haan ji, kam cheeni. Yah kitne ka hai?",
+              "english": "Customer: Yes please, less sugar. How much is this?",
+              "note": "हाँ जी = polite 'yes'."
+            },
+            {
+              "devanagari": "दुकानदार: कुल पचास रुपये हैं।",
+              "roman": "Dukaandaar: Kul pachaas rupaye hain.",
+              "english": "Vendor: The total is fifty rupees.",
+              "note": "कुल (total), पचास (50), रुपये (rupees)."
+            },
+            {
+              "devanagari": "ग्राहक: यह लीजिए। धन्यवाद!",
+              "roman": "Grahak: Yah lijiye. Dhanyavaad!",
+              "english": "Customer: Here you go (lit. 'Please take this'). Thank you!",
+              "note": "लीजिए (please take) is a super useful polite phrase."
+            }
+          ]
+        },
+        {
+          "heading": "Dialogue 2: Meeting a New Friend",
+          "body": "Now combine pronouns, postpositions (से = from, में = in), and present continuous (सीख रहा हूँ = am learning) into a natural first introduction.",
+          "examples": [
+            {
+              "devanagari": "अमन: नमस्ते! आपका नाम क्या है?",
+              "roman": "Aman: Namaste! Aapka naam kya hai?",
+              "english": "Aman: Hello! What is your name?",
+              "note": "Polite आप + का -> आपका."
+            },
+            {
+              "devanagari": "ईथन: नमस्ते! मेरा नाम ईथन है। मैं अमेरिका से हूँ।",
+              "roman": "Ethan: Namaste! Mera naam Ethan hai. Main America se hoon.",
+              "english": "Ethan: Hello! My name is Ethan. I am from America.",
+              "note": "अमेरिका + से = 'from America'."
+            },
+            {
+              "devanagari": "अमन: वाह! आप बहुत अच्छी हिंदी बोलते हैं।",
+              "roman": "Aman: Vaah! Aap bahut achhi hindi bolte hain.",
+              "english": "Aman: Wow! You speak very good Hindi.",
+              "note": "हिंदी is feminine -> अच्छी (good); आप -> बोलते हैं."
+            },
+            {
+              "devanagari": "ईथन: धन्यवाद! मैं अभी हिंदी सीख रहा हूँ।",
+              "roman": "Ethan: Dhanyavaad! Main abhi hindi seekh raha hoon.",
+              "english": "Ethan: Thank you! I am currently learning Hindi.",
+              "note": "सीख + रहा + हूँ (present continuous)."
+            },
+            {
+              "devanagari": "अमन: आपसे मिलकर बहुत खुशी हुई!",
+              "roman": "Aman: Aapse milkar bahut khushi hui!",
+              "english": "Aman: Very nice to meet you! (lit. 'Meeting with you brought much happiness!')",
+              "note": "Memorize this golden closing phrase!"
+            }
+          ]
+        }
+      ],
+      "dialogues": [
+        {
+          "id": "dlg-chai-stall",
+          "title": {
+            "en": "Ordering Chai & Samosas",
+            "hi": "चाय और समोसे ऑर्डर करना"
+          },
+          "lines": [
+            {
+              "speaker": "Customer",
+              "devanagari": "नमस्ते भैया! एक गरम चाय और दो समोसे चाहिए।",
+              "roman": "Namaste bhaiya! Ek garam chai aur do samose chahiye.",
+              "english": "Hello brother! I'd like one hot chai and two samosas.",
+              "breakdown": [
+                { "word": "नमस्ते", "roman": "namaste", "meaning": "hello" },
+                { "word": "भैया", "roman": "bhaiya", "meaning": "brother (friendly address)" },
+                { "word": "एक", "roman": "ek", "meaning": "one" },
+                { "word": "गरम", "roman": "garam", "meaning": "hot" },
+                { "word": "चाय", "roman": "chai", "meaning": "tea" },
+                { "word": "और", "roman": "aur", "meaning": "and" },
+                { "word": "दो", "roman": "do", "meaning": "two" },
+                { "word": "समोसे", "roman": "samose", "meaning": "samosas (pl.)" },
+                { "word": "चाहिए", "roman": "chahiye", "meaning": "want / need" }
+              ]
+            },
+            {
+              "speaker": "Vendor",
+              "devanagari": "जी, अभी देता हूँ। क्या चीनी कम चाहिए?",
+              "roman": "Ji, abhi deta hoon. Kya cheeni kam chahiye?",
+              "english": "Yes, right away. Do you want less sugar?",
+              "breakdown": [
+                { "word": "जी", "roman": "ji", "meaning": "yes (polite)" },
+                { "word": "अभी", "roman": "abhi", "meaning": "right now" },
+                { "word": "देता हूँ", "roman": "deta hoon", "meaning": "I give" },
+                { "word": "क्या", "roman": "kya", "meaning": "(yes/no question marker)" },
+                { "word": "चीनी", "roman": "cheeni", "meaning": "sugar" },
+                { "word": "कम", "roman": "kam", "meaning": "less" },
+                { "word": "चाहिए", "roman": "chahiye", "meaning": "needed/wanted" }
+              ]
+            },
+            {
+              "speaker": "Customer",
+              "devanagari": "हाँ जी, कम चीनी। यह कितने का है?",
+              "roman": "Haan ji, kam cheeni. Yah kitne ka hai?",
+              "english": "Yes please, less sugar. How much is this?",
+              "breakdown": [
+                { "word": "हाँ जी", "roman": "haan ji", "meaning": "yes please" },
+                { "word": "कम चीनी", "roman": "kam cheeni", "meaning": "less sugar" },
+                { "word": "यह", "roman": "yah", "meaning": "this" },
+                { "word": "कितने का", "roman": "kitne ka", "meaning": "of how much (cost)" },
+                { "word": "है", "roman": "hai", "meaning": "is" }
+              ]
+            },
+            {
+              "speaker": "Vendor",
+              "devanagari": "कुल पचास रुपये हैं।",
+              "roman": "Kul pachaas rupaye hain.",
+              "english": "The total is fifty rupees.",
+              "breakdown": [
+                { "word": "कुल", "roman": "kul", "meaning": "total" },
+                { "word": "पचास", "roman": "pachaas", "meaning": "fifty" },
+                { "word": "रुपये", "roman": "rupaye", "meaning": "rupees" },
+                { "word": "हैं", "roman": "hain", "meaning": "are" }
+              ]
+            },
+            {
+              "speaker": "Customer",
+              "devanagari": "यह लीजिए। धन्यवाद!",
+              "roman": "Yah lijiye. Dhanyavaad!",
+              "english": "Here you go. Thank you!",
+              "breakdown": [
+                { "word": "यह", "roman": "yah", "meaning": "this" },
+                { "word": "लीजिए", "roman": "lijiye", "meaning": "please take" },
+                { "word": "धन्यवाद", "roman": "dhanyavaad", "meaning": "thank you" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dlg-new-friend",
+          "title": {
+            "en": "Meeting a New Friend",
+            "hi": "नए दोस्त से मिलना"
+          },
+          "lines": [
+            {
+              "speaker": "Aman",
+              "devanagari": "नमस्ते! आपका नाम क्या है?",
+              "roman": "Namaste! Aapka naam kya hai?",
+              "english": "Hello! What is your name?",
+              "breakdown": [
+                { "word": "नमस्ते", "roman": "namaste", "meaning": "hello" },
+                { "word": "आपका", "roman": "aapka", "meaning": "your (polite)" },
+                { "word": "नाम", "roman": "naam", "meaning": "name" },
+                { "word": "क्या", "roman": "kya", "meaning": "what" },
+                { "word": "है", "roman": "hai", "meaning": "is" }
+              ]
+            },
+            {
+              "speaker": "Ethan",
+              "devanagari": "नमस्ते! मेरा नाम ईथन है। मैं अमेरिका से हूँ।",
+              "roman": "Namaste! Mera naam Ethan hai. Main America se hoon.",
+              "english": "Hello! My name is Ethan. I am from America.",
+              "breakdown": [
+                { "word": "मेरा", "roman": "mera", "meaning": "my" },
+                { "word": "नाम", "roman": "naam", "meaning": "name" },
+                { "word": "ईथन", "roman": "Ethan", "meaning": "Ethan" },
+                { "word": "है", "roman": "hai", "meaning": "is" },
+                { "word": "मैं", "roman": "main", "meaning": "I" },
+                { "word": "अमेरिका", "roman": "America", "meaning": "America" },
+                { "word": "से", "roman": "se", "meaning": "from" },
+                { "word": "हूँ", "roman": "hoon", "meaning": "am" }
+              ]
+            },
+            {
+              "speaker": "Aman",
+              "devanagari": "वाह! आप बहुत अच्छी हिंदी बोलते हैं।",
+              "roman": "Vaah! Aap bahut achhi hindi bolte hain.",
+              "english": "Wow! You speak very good Hindi.",
+              "breakdown": [
+                { "word": "वाह", "roman": "vaah", "meaning": "wow" },
+                { "word": "आप", "roman": "aap", "meaning": "you (polite)" },
+                { "word": "बहुत", "roman": "bahut", "meaning": "very" },
+                { "word": "अच्छी", "roman": "achhi", "meaning": "good (fem.)" },
+                { "word": "हिंदी", "roman": "hindi", "meaning": "Hindi" },
+                { "word": "बोलते हैं", "roman": "bolte hain", "meaning": "speak" }
+              ]
+            },
+            {
+              "speaker": "Ethan",
+              "devanagari": "धन्यवाद! मैं अभी हिंदी सीख रहा हूँ।",
+              "roman": "Dhanyavaad! Main abhi hindi seekh raha hoon.",
+              "english": "Thank you! I am currently learning Hindi.",
+              "breakdown": [
+                { "word": "धन्यवाद", "roman": "dhanyavaad", "meaning": "thank you" },
+                { "word": "मैं", "roman": "main", "meaning": "I" },
+                { "word": "अभी", "roman": "abhi", "meaning": "right now / currently" },
+                { "word": "हिंदी", "roman": "hindi", "meaning": "Hindi" },
+                { "word": "सीख रहा हूँ", "roman": "seekh raha hoon", "meaning": "am learning" }
+              ]
+            },
+            {
+              "speaker": "Aman",
+              "devanagari": "आपसे मिलकर बहुत खुशी हुई!",
+              "roman": "Aapse milkar bahut khushi hui!",
+              "english": "Very nice to meet you!",
+              "breakdown": [
+                { "word": "आपसे", "roman": "aapse", "meaning": "with you (polite)" },
+                { "word": "मिलकर", "roman": "milkar", "meaning": "having met" },
+                { "word": "बहुत", "roman": "bahut", "meaning": "very much" },
+                { "word": "खुशी", "roman": "khushi", "meaning": "happiness" },
+                { "word": "हुई", "roman": "hui", "meaning": "happened" }
+              ]
+            }
+          ]
+        }
+      ],
+      "quick_reference": [
+        { "devanagari": "एक / दो / तीन", "roman": "ek / do / teen", "english": "one / two / three", "note": "Essential for ordering food & drinks" },
+        { "devanagari": "और", "roman": "aur", "english": "and / more", "note": "चाय और समोसे (chai and samosas)" },
+        { "devanagari": "अभी", "roman": "abhi", "english": "right now / currently", "note": "मैं अभी सीख रहा हूँ" },
+        { "devanagari": "यह लीजिए", "roman": "yah lijiye", "english": "Here you go (polite)", "note": "Say when handing money or an item" },
+        { "devanagari": "आपसे मिलकर खुशी हुई", "roman": "aapse milkar khushi hui", "english": "Nice to meet you", "note": "Golden conversation closer" }
+      ],
+      "sentence_engine_challenge": {
+        "enabled": true,
+        "target_view": "sentence-engine",
+        "title": {
+          "en": "Final 5-Sentence Self-Check (Test in Sentence Engine)",
+          "hi": "फाइनल 5-वाक्य जांच (सेंटेंस इंजन में परखें)"
+        },
+        "instructions": {
+          "en": "Type each sentence below phonetically, then open it in the Sentence Engine to inspect its grammar laws, SOV structure, and word-by-word gloss.",
+          "hi": "नीचे दिए गए 5 वाक्य फ़ोनेटिक रूप से टाइप करें और फिर सेंटेंस इंजन में उनके व्याकरण नियम और शब्द-दर-शब्द अर्थ जांचें।"
+        }
+      },
+      "typing_drills": [
+        {
+          "prompt_en": "Challenge 1/5 — Introduce yourself: 'My name is Aman.'",
+          "expected_roman": "mera naam aman hai",
+          "expected_devanagari": "मेरा नाम अमन है",
+          "hint": "Possessive (मेरा) + नाम + अमन + है (HI-LAW-01, HI-LAW-02, HI-LAW-09)"
+        },
+        {
+          "prompt_en": "Challenge 2/5 — State what you're doing right now: 'I am learning Hindi.' (male)",
+          "expected_roman": "main hindi seekh raha hoon",
+          "expected_devanagari": "मैं हिंदी सीख रहा हूँ",
+          "hint": "SOV + stem सीख + रहा + हूँ (HI-LAW-01, HI-LAW-04)"
+        },
+        {
+          "prompt_en": "Challenge 3/5 — Order politely: 'I need one hot chai.'",
+          "expected_roman": "mujhe ek garam chai chahiye",
+          "expected_devanagari": "मुझे एक गरम चाय चाहिए",
+          "hint": "मुझे + एक + गरम + चाय + चाहिए (HI-LAW-07, HI-LAW-10)"
+        },
+        {
+          "prompt_en": "Challenge 4/5 — Ask a real question: 'Do you speak English?' (polite)",
+          "expected_roman": "kya aap angrezi bolte hain",
+          "expected_devanagari": "क्या आप अंग्रेज़ी बोलते हैं",
+          "hint": "Start with क्या + आप + अंग्रेज़ी + बोलते हैं (HI-LAW-03, HI-LAW-10, HI-LAW-11)"
+        },
+        {
+          "prompt_en": "Challenge 5/5 — Combine postposition + negation: 'I do not live in Delhi.' (male)",
+          "expected_roman": "main dilli mein nahin rahta",
+          "expected_devanagari": "मैं दिल्ली में नहीं रहता",
+          "hint": "मैं + दिल्ली में + नहीं + रहता (HI-LAW-06, HI-LAW-12)"
+        }
+      ]
+    }
+  ]
+}

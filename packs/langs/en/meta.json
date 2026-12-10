@@ -1,0 +1,13 @@
+{
+  "code": "en",
+  "native_name": "English",
+  "names": {
+    "en": "English",
+    "hi": "अंग्रेज़ी"
+  },
+  "script": "Latin",
+  "direction": "ltr",
+  "word_order": "SVO",
+  "has_transliteration": false,
+  "font_family": "'Inter', 'Noto Sans', system-ui, -apple-system, sans-serif"
+}

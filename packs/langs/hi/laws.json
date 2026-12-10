@@ -1,0 +1,602 @@
+[
+  {
+    "id": "HI-LAW-01",
+    "lang": "hi",
+    "category": "word_order",
+    "difficulty": 1,
+    "title": {
+      "en": "SOV Word Order (Subject + Object + Verb)",
+      "hi": "SOV शब्द क्रम (कर्ता + कर्म + क्रिया)"
+    },
+    "summary": {
+      "en": "Hindi places the verb at the very end of the sentence: Subject → Object → Verb.",
+      "hi": "हिंदी में क्रिया वाक्य के सबसे अंत में आती है: कर्ता → कर्म → क्रिया।"
+    },
+    "formula": {
+      "en": "[Subject] + [Object / Complement] + [Main Verb] + [Auxiliary / Copula]",
+      "hi": "[कर्ता] + [कर्म / पूरक] + [मुख्य क्रिया] + [सहायक क्रिया]"
+    },
+    "explanation": {
+      "en": "Unlike English (Subject-Verb-Object), Hindi is strictly verb-final (Subject-Object-Verb). Even when you add time, place, or manner phrases, the main verb and its auxiliary (हूँ, है, हैं, हो) stay anchored at the end of the clause.",
+      "hi": "अंग्रेज़ी (कर्ता-क्रिया-कर्म) के विपरीत, हिंदी में क्रिया हमेशा वाक्य के अंत में रहती है (कर्ता-कर्म-क्रिया)। समय, स्थान या रीति के शब्द जोड़ने पर भी मुख्य क्रिया और सहायक क्रिया (हूँ, है, हैं, हो) अंत में ही रहती हैं।"
+    },
+    "common_mistake": {
+      "en": "Copying English SVO order: 'मैं खाता हूँ सेब' (I eat apple) instead of putting 'सेब' before the verb.",
+      "hi": "अंग्रेज़ी SVO क्रम की नकल करना: 'मैं खाता हूँ सेब' लिखना, जबकि 'सेब' क्रिया से पहले आना चाहिए।"
+    },
+    "fix_rule": {
+      "en": "Move the direct object directly before the verb: 'मैं सेब खाता हूँ'.",
+      "hi": "कर्म को क्रिया से ठीक पहले रखें: 'मैं सेब खाता हूँ'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं सेब खाता हूँ।",
+        "roman": "main seb khaataa hoon.",
+        "en": "I eat an apple.",
+        "breakdown": "मैं (I, S) + सेब (apple, O) + खाता हूँ (eat, V)"
+      },
+      {
+        "devanagari": "वह पानी पीती है।",
+        "roman": "vah paanii piitii hai.",
+        "en": "She drinks water.",
+        "breakdown": "वह (she, S) + पानी (water, O) + पीती है (drinks, V)"
+      },
+      {
+        "devanagari": "हम हिंदी सीखते हैं।",
+        "roman": "ham hindii siikhte hain.",
+        "en": "We learn Hindi.",
+        "breakdown": "हम (we, S) + हिंदी (Hindi, O) + सीखते हैं (learn, V)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-02",
+    "lang": "hi",
+    "category": "agreement",
+    "difficulty": 1,
+    "title": {
+      "en": "Subject–Copula Agreement (हूँ / है / हैं / हो)",
+      "hi": "कर्ता–सहायक क्रिया संगति (हूँ / है / हैं / हो)"
+    },
+    "summary": {
+      "en": "The present-tense copula 'होना' (to be) must match the subject's person, number, and politeness level.",
+      "hi": "वर्तमान काल की सहायक क्रिया 'होना' (हूँ/है/हैं/हो) को कर्ता के पुरुष, वचन और आदर-स्तर के अनुसार बदलना आवश्यक है।"
+    },
+    "formula": {
+      "en": "मैं → हूँ | तू / यह / वह (sg) → है | तुम → हो | आप / हम / ये / वे (pl/formal) → हैं",
+      "hi": "मैं → हूँ | तू / यह / वह (एकवचन) → है | तुम → हो | आप / हम / ये / वे (बहुवचन/आदरसूचक) → हैं"
+    },
+    "explanation": {
+      "en": "In Hindi, 'हूँ' is used exclusively with 'मैं' (I). 'हो' is used exclusively with 'तुम' (informal/familiar you). Singular third-person subjects ('यह', 'वह', a single person/thing) take 'है', whereas plural subjects ('हम', 'ये', 'वे') and formal 'आप' always take nasalized 'हैं'.",
+      "hi": "हिंदी में 'हूँ' केवल 'मैं' के साथ आता है और 'हो' केवल 'तुम' के साथ। एकवचन अन्य पुरुष ('यह', 'वह', एक व्यक्ति/वस्तु) के साथ 'है' लगता है, जबकि बहुवचन ('हम', 'ये', 'वे') और आदरसूचक 'आप' के साथ हमेशा अनुस्वार सहित 'हैं' लगता है।"
+    },
+    "common_mistake": {
+      "en": "Using 'है' for every subject (e.g., 'मैं खुश है') or using 'हो' with formal 'आप' (e.g., 'आप कैसे हो').",
+      "hi": "हर कर्ता के साथ 'है' लगाना (जैसे 'मैं खुश है') या 'आप' के साथ 'हो' लगाना (जैसे 'आप कैसे हो')।"
+    },
+    "fix_rule": {
+      "en": "Match the final copula to the subject: 'मैं खुश हूँ', 'आप कैसे हैं', 'तुम कैसे हो'.",
+      "hi": "अंतिम सहायक क्रिया को कर्ता से मिलाएँ: 'मैं खुश हूँ', 'आप कैसे हैं', 'तुम कैसे हो'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं खुश हूँ।",
+        "roman": "main khush hoon.",
+        "en": "I am happy.",
+        "breakdown": "मैं (I) + खुश (happy) + हूँ (am)"
+      },
+      {
+        "devanagari": "आप कैसे हैं?",
+        "roman": "aap kaise hain?",
+        "en": "How are you? (formal)",
+        "breakdown": "आप (you, formal) + कैसे (how, pl/hon) + हैं (are)"
+      },
+      {
+        "devanagari": "तुम अच्छे हो।",
+        "roman": "tum acche ho.",
+        "en": "You are good. (familiar)",
+        "breakdown": "तुम (you, familiar) + अच्छे (good, m.pl) + हो (are)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-03",
+    "lang": "hi",
+    "category": "gender_agreement",
+    "difficulty": 1,
+    "title": {
+      "en": "Grammatical Gender & Adjective Agreement (-आ / -ई / -ए)",
+      "hi": "व्याकरणिक लिंग और विशेषण संगति (-आ / -ई / -ए)"
+    },
+    "summary": {
+      "en": "Every Hindi noun is either masculine or feminine, and variable '-आ' adjectives change endings to agree with the noun's gender, number, and case.",
+      "hi": "हिंदी में प्रत्येक संज्ञा पुल्लिंग या स्त्रीलिंग होती है, और '-आ' अंत वाले विशेषण संज्ञा के लिंग, वचन और कारक के अनुसार बदलते हैं।"
+    },
+    "formula": {
+      "en": "Masc. Sg. Direct → -आ (अच्छा) | Masc. Pl. / Oblique → -ए (अच्छे) | Fem. Sg./Pl. → -ई (अच्छी)",
+      "hi": "पुल्लिंग एकवचन → -आ (अच्छा) | पुल्लिंग बहुवचन / तिर्यक → -ए (अच्छे) | स्त्रीलिंग → -ई (अच्छी)"
+    },
+    "explanation": {
+      "en": "Adjectives ending in '-आ' (like अच्छा, बड़ा, छोटा, नया, पुराना) inflect to match the noun they describe: 'बड़ा घर' (big house, masc sg), 'बड़े घर' (big houses, masc pl), 'बड़ी किताब' (big book, fem). Adjectives not ending in '-आ' (like सुंदर, खुश, लाल, गरम) are invariant and never change.",
+      "hi": "'-आ' से समाप्त होने वाले विशेषण (अच्छा, बड़ा, छोटा, नया, पुराना) संज्ञा के अनुसार रूप बदलते हैं: 'बड़ा घर' (पुल्लिंग एकवचन), 'बड़े घर' (पुल्लिंग बहुवचन), 'बड़ी किताब' (स्त्रीलिंग)। अन्य विशेषण (सुंदर, खुश, लाल, गरम) अपरिवर्तनीय रहते हैं।"
+    },
+    "common_mistake": {
+      "en": "Keeping the masculine '-आ' form with feminine or plural nouns: 'बड़ा किताब' or 'तुम अच्छा हो'.",
+      "hi": "स्त्रीलिंग या बहुवचन के साथ पुल्लिंग '-आ' रूप रखना: 'बड़ा किताब' या 'तुम अच्छा हो'।"
+    },
+    "fix_rule": {
+      "en": "Change '-आ' to '-ई' for feminine nouns ('बड़ी किताब') and to '-ए' for masculine plural or 'तुम/आप' ('तुम अच्छे हो').",
+      "hi": "स्त्रीलिंग के लिए '-आ' को '-ई' करें ('बड़ी किताब') और पुल्लिंग बहुवचन या 'तुम/आप' के लिए '-ए' करें ('तुम अच्छे हो')।"
+    },
+    "examples": [
+      {
+        "devanagari": "यह अच्छा लड़का है।",
+        "roman": "yah acchaa ladkaa hai.",
+        "en": "This is a good boy.",
+        "breakdown": "यह (this) + अच्छा (good, m.sg) + लड़का (boy, m.sg) + है (is)"
+      },
+      {
+        "devanagari": "यह अच्छी किताब है।",
+        "roman": "yah acchii kitaab hai.",
+        "en": "This is a good book.",
+        "breakdown": "यह (this) + अच्छी (good, f) + किताब (book, f) + है (is)"
+      },
+      {
+        "devanagari": "वे अच्छे लड़के हैं।",
+        "roman": "ve acche ladke hain.",
+        "en": "They are good boys.",
+        "breakdown": "वे (they) + अच्छे (good, m.pl) + लड़के (boys, m.pl) + हैं (are)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-04",
+    "lang": "hi",
+    "category": "tense_aspect",
+    "difficulty": 1,
+    "title": {
+      "en": "Habitual Present Participle Agreement (-ता / -ती / -ते + Copula)",
+      "hi": "सामान्य वर्तमान कृदंत संगति (-ता / -ती / -ते + सहायक क्रिया)"
+    },
+    "summary": {
+      "en": "To express habits or general truths, attach -ता (masc sg), -ती (fem), or -ते (masc pl / formal) to the verb stem and follow with the matching copula.",
+      "hi": "आदत या सामान्य सत्य बताने के लिए क्रिया के मूल रूप (धातु) में -ता (पु. एकवचन), -ती (स्त्री.), या -ते (पु. बहुवचन/आदर) जोड़कर सहायक क्रिया लगाते हैं।"
+    },
+    "formula": {
+      "en": "[Verb Stem] + [-ता (m.sg) / -ती (f) / -ते (m.pl, तुम, आप, हम, वे)] + [हूँ / है / हो / हैं]",
+      "hi": "[क्रिया धातु] + [-ता (पु. एकवचन) / -ती (स्त्रीलिंग) / -ते (पु. बहुवचन, तुम, आप, हम, वे)] + [हूँ / है / हो / हैं]"
+    },
+    "explanation": {
+      "en": "Drop '-ना' from the infinitive (e.g., खाना → खा, सीखना → सीख) to get the stem. Add '-ता' for a single male speaker/subject, '-ती' for any female subject, and '-ते' for masculine plural subjects ('हम', 'वे') as well as 'तुम' and 'आप' (when masculine or mixed).",
+      "hi": "क्रिया के सामान्य रूप से '-ना' हटाकर धातु प्राप्त करें (खाना → खा, सीखना → सीख)। पुल्लिंग एकवचन के साथ '-ता', स्त्रीलिंग के साथ '-ती', तथा पुल्लिंग बहुवचन ('हम', 'वे') और 'तुम/आप' के साथ '-ते' जोड़ें।"
+    },
+    "common_mistake": {
+      "en": "Using singular '-ता' with plural/formal subjects ('हम जाता हैं', 'आप सीखता हैं') or with feminine subjects ('वह लड़की जाता है').",
+      "hi": "बहुवचन/आदरसूचक के साथ '-ता' लगाना ('हम जाता हैं', 'आप सीखता हैं') या स्त्रीलिंग के साथ '-ता' लगाना ('वह लड़की जाता है')।"
+    },
+    "fix_rule": {
+      "en": "Match the participle ending to the subject's gender and number: 'हम जाते हैं', 'आप सीखते हैं', 'वह लड़की जाती है'.",
+      "hi": "कृदंत के अंत को कर्ता के लिंग और वचन से मिलाएँ: 'हम जाते हैं', 'आप सीखते हैं', 'वह लड़की जाती है'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं रोज़ किताब पढ़ता हूँ।",
+        "roman": "main roz kitaab padhtaa hoon.",
+        "en": "I read a book every day. (male speaker)",
+        "breakdown": "मैं (I) + रोज़ (daily) + किताब (book) + पढ़ता (read, m.sg) + हूँ (am)"
+      },
+      {
+        "devanagari": "वह लड़की स्कूल जाती है।",
+        "roman": "vah ladkii skool jaatii hai.",
+        "en": "That girl goes to school.",
+        "breakdown": "वह लड़की (that girl, f.sg) + स्कूल (school) + जाती (goes, f) + है (is)"
+      },
+      {
+        "devanagari": "आप हिंदी सीखते हैं।",
+        "roman": "aap hindii siikhte hain.",
+        "en": "You learn Hindi. (formal)",
+        "breakdown": "आप (you, formal) + हिंदी (Hindi) + सीखते (learn, m.pl/hon) + हैं (are)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-05",
+    "lang": "hi",
+    "category": "tense_aspect",
+    "difficulty": 1,
+    "title": {
+      "en": "Present Continuous / Progressive (रहा / रही / रहे + Copula)",
+      "hi": "अपूर्ण वर्तमान / निरंतर काल (रहा / रही / रहे + सहायक क्रिया)"
+    },
+    "summary": {
+      "en": "Ongoing actions happening right now use the bare verb stem + रहा (m.sg) / रही (f) / रहे (m.pl) + present copula.",
+      "hi": "अभी चल रहे कार्य को बताने के लिए क्रिया धातु + रहा (पु. एकवचन) / रही (स्त्री.) / रहे (पु. बहुवचन) + वर्तमान सहायक क्रिया का प्रयोग होता है।"
+    },
+    "formula": {
+      "en": "[Verb Stem] + [रहा (m.sg) / रही (f) / रहे (m.pl, तुम, आप)] + [हूँ / है / हो / हैं]",
+      "hi": "[क्रिया धातु] + [रहा (पु. एकवचन) / रही (स्त्रीलिंग) / रहे (पु. बहुवचन, तुम, आप)] + [हूँ / है / हो / हैं]"
+    },
+    "explanation": {
+      "en": "Unlike the habitual present, the main verb stem stays bare (no '-ता/-ती/-ते'). Instead, the progressive marker 'रहना' carries the gender and number agreement: 'रहा' for masc sg, 'रही' for fem sg/pl, and 'रहे' for masc pl or formal 'आप'/'तुम'.",
+      "hi": "सामान्य वर्तमान के विपरीत, इसमें मुख्य क्रिया धातु बिना किसी प्रत्यय के रहती है। लिंग और वचन का परिवर्तन 'रहा / रही / रहे' में होता है और उसके बाद कर्ता के अनुसार सहायक क्रिया आती है।"
+    },
+    "common_mistake": {
+      "en": "Using 'रहा' for feminine or plural subjects ('वह लड़की खा रहा है', 'हम जा रहा हैं') or adding '-ता' before 'रहा'.",
+      "hi": "स्त्रीलिंग या बहुवचन के साथ 'रहा' लगाना ('वह लड़की खा रहा है', 'हम जा रहा हैं') या 'रहा' से पहले '-ता' जोड़ना।"
+    },
+    "fix_rule": {
+      "en": "Keep the verb stem bare and inflect 'रहा/रही/रहे' to match the subject: 'वह लड़की खा रही है', 'हम जा रहे हैं'.",
+      "hi": "धातु को मूल रूप में रखें और कर्ता के अनुसार 'रहा/रही/रहे' बदलें: 'वह लड़की खा रही है', 'हम जा रहे हैं'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं पानी पी रहा हूँ।",
+        "roman": "main paanii pii rahaa hoon.",
+        "en": "I am drinking water. (male speaker)",
+        "breakdown": "मैं (I) + पानी (water) + पी (drink, stem) + रहा (prog, m.sg) + हूँ (am)"
+      },
+      {
+        "devanagari": "वह किताब पढ़ रही है।",
+        "roman": "vah kitaab padh rahii hai.",
+        "en": "She is reading a book.",
+        "breakdown": "वह (she) + किताब (book) + पढ़ (read, stem) + रही (prog, f) + है (is)"
+      },
+      {
+        "devanagari": "हम हिंदी सीख रहे हैं।",
+        "roman": "ham hindii siikh rahe hain.",
+        "en": "We are learning Hindi.",
+        "breakdown": "हम (we) + हिंदी (Hindi) + सीख (learn, stem) + रहे (prog, m.pl) + हैं (are)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-06",
+    "lang": "hi",
+    "category": "postpositions",
+    "difficulty": 1,
+    "title": {
+      "en": "Postpositions Follow Nouns (में, पर, से, को, के लिए)",
+      "hi": "परसर्ग संज्ञा के बाद आते हैं (में, पर, से, को, के लिए)"
+    },
+    "summary": {
+      "en": "Hindi uses postpositions placed AFTER the noun, not prepositions before the noun.",
+      "hi": "हिंदी में परसर्ग (कारक चिह्न) हमेशा संज्ञा या सर्वनाम के बाद आते हैं, पहले नहीं।"
+    },
+    "formula": {
+      "en": "[Noun (Oblique)] + [Postposition: में (in) / पर (on) / से (from, with) / को (to) / के लिए (for)]",
+      "hi": "[संज्ञा (तिर्यक रूप)] + [परसर्ग: में / पर / से / को / के लिए]"
+    },
+    "explanation": {
+      "en": "Where English says 'in the room' or 'on the table', Hindi puts the spatial/case marker directly after the noun: 'कमरे में' (room in), 'मेज़ पर' (table on). Compound postpositions like 'के लिए' (for) and 'के साथ' (with) also follow the noun.",
+      "hi": "जहाँ अंग्रेज़ी में 'in the room' या 'on the table' होता है, हिंदी में परसर्ग संज्ञा के ठीक बाद आता है: 'कमरे में', 'मेज़ पर'। 'के लिए' और 'के साथ' जैसे संयुक्त परसर्ग भी संज्ञा के बाद ही आते हैं।"
+    },
+    "common_mistake": {
+      "en": "Placing a postposition before the noun as in English: 'में कमरा' or 'पर मेज़'.",
+      "hi": "अंग्रेज़ी की तरह परसर्ग को संज्ञा से पहले रखना: 'में कमरा' या 'पर मेज़'।"
+    },
+    "fix_rule": {
+      "en": "Place the postposition after the noun (in oblique form if applicable): 'कमरे में', 'मेज़ पर'.",
+      "hi": "परसर्ग को संज्ञा के बाद रखें (आवश्यकतानुसार तिर्यक रूप के साथ): 'कमरे में', 'मेज़ पर'।"
+    },
+    "examples": [
+      {
+        "devanagari": "किताब मेज़ पर है।",
+        "roman": "kitaab mez par hai.",
+        "en": "The book is on the table.",
+        "breakdown": "किताब (book) + मेज़ (table) + पर (on) + है (is)"
+      },
+      {
+        "devanagari": "वह कमरे में है।",
+        "roman": "vah kamre men hai.",
+        "en": "He/She is in the room.",
+        "breakdown": "वह (he/she) + कमरे (room, obl) + में (in) + है (is)"
+      },
+      {
+        "devanagari": "यह चाय आपके लिए है।",
+        "roman": "yah chaay aapke liye hai.",
+        "en": "This tea is for you.",
+        "breakdown": "यह (this) + चाय (tea) + आपके लिए (for you) + है (is)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-07",
+    "lang": "hi",
+    "category": "case_morphology",
+    "difficulty": 2,
+    "title": {
+      "en": "Oblique Case Before Postpositions (लड़का → लड़के ने, मैं + को → मुझे)",
+      "hi": "परसर्ग से पहले तिर्यक कारक (लड़का → लड़के ने, मैं + को → मुझे)"
+    },
+    "summary": {
+      "en": "Nouns, adjectives, and pronouns shift into their oblique form whenever they are followed by a postposition.",
+      "hi": "किसी भी परसर्ग (ने, को, में, पर, से, का) के तुरंत पहले आने पर संज्ञा, विशेषण और सर्वनाम अपने तिर्यक रूप में बदल जाते हैं।"
+    },
+    "formula": {
+      "en": "Masc. -आ noun + postposition → -ए + postposition (लड़का → लड़के ने, कमरा → कमरे में) | मैं + को → मुझे | मैं + ने → मैंने",
+      "hi": "पुल्लिंग -आ संज्ञा + परसर्ग → -ए + परसर्ग (लड़का → लड़के ने, कमरा → कमरे में) | मैं + को → मुझे | मैं + ने → मैंने"
+    },
+    "explanation": {
+      "en": "Masculine nouns ending in '-आ' (like लड़का, कमरा, बच्चा, दरवाज़ा) change '-आ' to '-ए' before any postposition. Pronouns fuse or change stem before postpositions: 'मैं + को' becomes 'मुझे', 'तू + को' becomes 'तुझे', 'वह + को' becomes 'उसे' (or 'उसको'), and 'मैं + ने' fuses as 'मैंने'.",
+      "hi": "'-आ' से समाप्त होने वाली पुल्लिंग संज्ञाएँ (लड़का, कमरा, बच्चा, दरवाज़ा) परसर्ग से पहले '-ए' में बदल जाती हैं। सर्वनाम भी रूप बदलते या जुड़ते हैं: 'मैं + को = मुझे', 'तू + को = तुझे', 'वह + को = उसे', और 'मैं + ने = मैंने'।"
+    },
+    "common_mistake": {
+      "en": "Leaving the direct form before a postposition: 'लड़का ने', 'कमरा में', 'मैं को', 'मैं ने'.",
+      "hi": "परसर्ग से पहले मूल रूप छोड़ देना: 'लड़का ने', 'कमरा में', 'मैं को', 'मैं ने'।"
+    },
+    "fix_rule": {
+      "en": "Convert the noun/pronoun to oblique before the postposition: 'लड़के ने', 'कमरे में', 'मुझे', 'मैंने'.",
+      "hi": "परसर्ग से पहले संज्ञा/सर्वनाम को तिर्यक रूप में बदलें: 'लड़के ने', 'कमरे में', 'मुझे', 'मैंने'।"
+    },
+    "examples": [
+      {
+        "devanagari": "लड़के ने सेब खाया।",
+        "roman": "ladke ne seb khaayaa.",
+        "en": "The boy ate an apple.",
+        "breakdown": "लड़के (boy, obl) + ने (erg) + सेब (apple) + खाया (ate)"
+      },
+      {
+        "devanagari": "मैं कमरे में हूँ।",
+        "roman": "main kamre men hoon.",
+        "en": "I am in the room.",
+        "breakdown": "मैं (I) + कमरे (room, obl) + में (in) + हूँ (am)"
+      },
+      {
+        "devanagari": "मुझे चाय पसंद है।",
+        "roman": "mujhe chaay pasand hai.",
+        "en": "I like tea.",
+        "breakdown": "मुझे (to me = मैं + को) + चाय (tea) + पसंद है (is liked)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-08",
+    "lang": "hi",
+    "category": "ergativity",
+    "difficulty": 3,
+    "title": {
+      "en": "Ergative 'ने' in Perfective Transitive Past Tense",
+      "hi": "सकर्मक भूतकाल में कर्ता कारक 'ने' का प्रयोग"
+    },
+    "summary": {
+      "en": "In simple/perfective past tense with transitive verbs, mark the subject with 'ने' and make the verb agree with the OBJECT, not the subject.",
+      "hi": "सकर्मक क्रियाओं के सामान्य/पूर्ण भूतकाल में कर्ता के साथ 'ने' लगता है और क्रिया कर्ता के बजाय कर्म (Object) के लिंग-वचन के अनुसार बदलती है।"
+    },
+    "formula": {
+      "en": "[Subject (Oblique)] + ने + [Direct Object] + [Past Verb agreeing with Object]",
+      "hi": "[कर्ता (तिर्यक)] + ने + [कर्म] + [कर्म के अनुसार भूतकाल क्रिया]"
+    },
+    "explanation": {
+      "en": "Hindi has split ergativity. When a transitive verb (like खाना, पढ़ना, देखना, लिखना) is in a perfective past tense, the subject takes 'ने'. Because 'ने' blocks subject agreement, the verb agrees in gender and number with the unmarked direct object: 'राम ने किताब पढ़ी' (किताब is feminine, so पढ़ी is feminine even though राम is male!).",
+      "hi": "हिंदी में सकर्मक क्रिया के पूर्ण भूतकाल (जैसे खाना, पढ़ना, देखना, लिखना) में कर्ता के बाद 'ने' आता है। 'ने' लगने के कारण क्रिया कर्ता से नहीं बल्कि कर्म से मेल खाती है: 'राम ने किताब पढ़ी' (यहाँ 'किताब' स्त्रीलिंग है, इसलिए 'पढ़ी' स्त्रीलिंग है)।"
+    },
+    "common_mistake": {
+      "en": "Omitting 'ने' with transitive past verbs or making the verb agree with the subject ('राम ने किताब पढ़ा').",
+      "hi": "सकर्मक भूतकाल में 'ने' छोड़ देना या क्रिया को कर्ता के अनुसार चलाना ('राम ने किताब पढ़ा')।"
+    },
+    "fix_rule": {
+      "en": "Add 'ने' after the oblique subject and match the past participle to the object's gender/number: 'राम ने किताब पढ़ी'.",
+      "hi": "तिर्यक कर्ता के बाद 'ने' लगाएँ और क्रिया को कर्म के लिंग-वचन से मिलाएँ: 'राम ने किताब पढ़ी'।"
+    },
+    "examples": [
+      {
+        "devanagari": "राम ने किताब पढ़ी।",
+        "roman": "raam ne kitaab padhii.",
+        "en": "Ram read a book.",
+        "breakdown": "राम ने (Ram, erg) + किताब (book, f.sg) + पढ़ी (read, f.sg)"
+      },
+      {
+        "devanagari": "सीता ने सेब खाया।",
+        "roman": "siitaa ne seb khaayaa.",
+        "en": "Sita ate an apple.",
+        "breakdown": "सीता ने (Sita, erg) + सेब (apple, m.sg) + खाया (ate, m.sg)"
+      },
+      {
+        "devanagari": "मैंने चाय पी।",
+        "roman": "mainne chaay pii.",
+        "en": "I drank tea.",
+        "breakdown": "मैंने (I + ने) + चाय (tea, f.sg) + पी (drank, f.sg)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-09",
+    "lang": "hi",
+    "category": "negation",
+    "difficulty": 1,
+    "title": {
+      "en": "Negation Placement ('नहीं' Right Before the Verb)",
+      "hi": "नकारात्मक वाक्य रचना ('नहीं' क्रिया से ठीक पहले)"
+    },
+    "summary": {
+      "en": "Place 'नहीं' directly before the main verb (or before the copula when there is no action verb).",
+      "hi": "नकारात्मक वाक्य बनाने के लिए 'नहीं' को मुख्य क्रिया से ठीक पहले (या केवल सहायक क्रिया होने पर उससे पहले) रखा जाता है।"
+    },
+    "formula": {
+      "en": "[Subject] + [Object] + नहीं + [Main Verb] + ([Copula])",
+      "hi": "[कर्ता] + [कर्म] + नहीं + [मुख्य क्रिया] + ([सहायक क्रिया])"
+    },
+    "explanation": {
+      "en": "In standard Hindi, 'नहीं' sits immediately before the verb phrase. In habitual negative sentences, the final present copula is often optionally dropped ('मैं नहीं जाता' or 'मैं नहीं जाता हूँ'), though keeping it is also clear and grammatical. Never place 'नहीं' at the very end after the copula.",
+      "hi": "मानक हिंदी में 'नहीं' क्रिया से ठीक पहले आता है। सामान्य वर्तमान के नकारात्मक वाक्यों में अंत की सहायक क्रिया वैकल्पिक रूप से छोड़ी जा सकती है ('मैं नहीं जाता' या 'मैं नहीं जाता हूँ')। 'नहीं' को सहायक क्रिया के बाद वाक्य के अंत में न रखें।"
+    },
+    "common_mistake": {
+      "en": "Putting 'नहीं' at the very end of the sentence: 'मैं जाता हूँ नहीं'.",
+      "hi": "'नहीं' को वाक्य के सबसे अंत में रखना: 'मैं जाता हूँ नहीं'।"
+    },
+    "fix_rule": {
+      "en": "Move 'नहीं' immediately before the verb: 'मैं नहीं जाता हूँ'.",
+      "hi": "'नहीं' को क्रिया से ठीक पहले ले आएँ: 'मैं नहीं जाता हूँ'।"
+    },
+    "examples": [
+      {
+        "devanagari": "मैं चाय नहीं पीता हूँ।",
+        "roman": "main chaay nahiin piitaa hoon.",
+        "en": "I do not drink tea.",
+        "breakdown": "मैं (I) + चाय (tea) + नहीं (not) + पीता हूँ (drink)"
+      },
+      {
+        "devanagari": "वह घर नहीं जा रही है।",
+        "roman": "vah ghar nahiin jaa rahii hai.",
+        "en": "She is not going home.",
+        "breakdown": "वह (she) + घर (home) + नहीं (not) + जा रही है (is going)"
+      },
+      {
+        "devanagari": "मैं खुश नहीं हूँ।",
+        "roman": "main khush nahiin hoon.",
+        "en": "I am not happy.",
+        "breakdown": "मैं (I) + खुश (happy) + नहीं (not) + हूँ (am)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-10",
+    "lang": "hi",
+    "category": "questions",
+    "difficulty": 2,
+    "title": {
+      "en": "Yes/No & Wh-Questions (क्या at Start vs. Question Words Before Verb)",
+      "hi": "प्रश्नवाचक वाक्य (हाँ/ना के लिए शुरू में 'क्या' तथा Wh-शब्द क्रिया से पहले)"
+    },
+    "summary": {
+      "en": "Start Yes/No questions with 'क्या' without changing word order; place Wh-question words (कहाँ, कब, कौन, क्या) right before the verb.",
+      "hi": "हाँ/ना वाले प्रश्नों में वाक्य के आरंभ में 'क्या' जोड़ा जाता है (शब्द क्रम नहीं बदलता), जबकि Wh-प्रश्न शब्द (कहाँ, कब, कौन, क्या) क्रिया से ठीक पहले आते हैं।"
+    },
+    "formula": {
+      "en": "Yes/No: क्या + [Statement]? | Wh-Question: [Subject] + [कहाँ / कब / कौन / क्या / कैसे] + [Verb]?",
+      "hi": "हाँ/ना: क्या + [साधारण वाक्य]? | Wh-प्रश्न: [कर्ता] + [कहाँ / कब / कौन / क्या / कैसे] + [क्रिया]?"
+    },
+    "explanation": {
+      "en": "Hindi does not invert subject and verb to ask a question. Placing 'क्या' at the very beginning turns any statement into a Yes/No question. Placing 'क्या' (or कहाँ, कब, कौन, क्यों, कैसे) inside the sentence right before the verb asks 'what/where/when/who/why/how'.",
+      "hi": "हिंदी में प्रश्न बनाने के लिए कर्ता और क्रिया का स्थान नहीं बदला जाता। वाक्य की शुरुआत में 'क्या' लगाने से हाँ/ना का प्रश्न बनता है। वहीं 'क्या', 'कहाँ', 'कब', 'कौन', 'क्यों', 'कैसे' को क्रिया से ठीक पहले रखने पर विशिष्ट जानकारी पूछी जाती है।"
+    },
+    "common_mistake": {
+      "en": "Confusing 'क्या आप चाय पीते हैं?' (Do you drink tea?) with 'आप क्या पीते हैं?' (What do you drink?), or inverting word order like English.",
+      "hi": "'क्या आप चाय पीते हैं?' (हाँ/ना प्रश्न) और 'आप क्या पीते हैं?' (क्या पीते हैं) में भ्रम करना, या अंग्रेज़ी की तरह शब्द क्रम उलटना।"
+    },
+    "fix_rule": {
+      "en": "Put 'क्या' first for Yes/No questions; put the Wh-word immediately before the verb for information questions.",
+      "hi": "हाँ/ना प्रश्न के लिए 'क्या' को सबसे पहले रखें; जानकारी वाले प्रश्न के लिए प्रश्नवाचक शब्द को क्रिया से ठीक पहले रखें।"
+    },
+    "examples": [
+      {
+        "devanagari": "क्या आप हिंदी बोलते हैं?",
+        "roman": "kyaa aap hindii bolte hain?",
+        "en": "Do you speak Hindi?",
+        "breakdown": "क्या (Yes/No marker) + आप (you) + हिंदी (Hindi) + बोलते हैं (speak)?"
+      },
+      {
+        "devanagari": "आप क्या पढ़ रहे हैं?",
+        "roman": "aap kyaa padh rahe hain?",
+        "en": "What are you reading?",
+        "breakdown": "आप (you) + क्या (what) + पढ़ रहे हैं (are reading)?"
+      },
+      {
+        "devanagari": "तुम कहाँ जा रहे हो?",
+        "roman": "tum kahaan jaa rahe ho?",
+        "en": "Where are you going?",
+        "breakdown": "तुम (you) + कहाँ (where) + जा रहे हो (are going)?"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-11",
+    "lang": "hi",
+    "category": "politeness",
+    "difficulty": 2,
+    "title": {
+      "en": "Three Levels of Politeness (तू / तुम / आप) & Imperatives",
+      "hi": "आदर के तीन स्तर (तू / तुम / आप) और आज्ञार्थक रूप"
+    },
+    "summary": {
+      "en": "Hindi has three 'you' pronouns—तू (intimate), तुम (familiar), आप (formal/respectful)—each with its own copula and command ending.",
+      "hi": "हिंदी में 'you' के तीन स्तर हैं—तू (अत्यंत घनिष्ठ), तुम (परिचित), और आप (आदरसूचक)—और प्रत्येक की अपनी सहायक क्रिया व आज्ञार्थक क्रिया होती है।"
+    },
+    "formula": {
+      "en": "तू → [stem] (आ, खा) | तुम → [stem]+ओ (आओ, खाओ) | आप → [stem]+इए (आइए, खाइए)",
+      "hi": "तू → [धातु] (आ, खा) | तुम → [धातु]+ओ (आओ, खाओ) | आप → [धातु]+इए (आइए, खाइए)"
+    },
+    "explanation": {
+      "en": "Always default to 'आप' with strangers, elders, teachers, and professionals; it takes plural verb forms and 'हैं'. Use 'तुम' with friends and younger people; it takes '-ते/-ती' + 'हो'. Reserve 'तू' only for very close friends, small children, or prayers; it takes singular verbs + 'है'.",
+      "hi": "अपरिचितों, बड़ों, शिक्षकों और औपचारिक स्थितियों में हमेशा 'आप' का प्रयोग करें (क्रिया बहुवचन + 'हैं')। मित्रों और बराबर वालों के साथ 'तुम' ('हो') तथा अत्यंत घनिष्ठ संबंध या छोटे बच्चों के लिए 'तू' ('है') का प्रयोग होता है।"
+    },
+    "common_mistake": {
+      "en": "Mixing politeness levels in one sentence, such as 'आप आओ' or 'आप कैसे हो'.",
+      "hi": "एक ही वाक्य में आदर के स्तर मिला देना, जैसे 'आप आओ' या 'आप कैसे हो'।"
+    },
+    "fix_rule": {
+      "en": "Keep pronoun, verb, and imperative on the same politeness tier: 'आप आइए' / 'तुम आओ', 'आप कैसे हैं' / 'तुम कैसे हो'.",
+      "hi": "सर्वनाम, क्रिया और आज्ञार्थक रूप को एक ही आदर स्तर पर रखें: 'आप आइए' / 'तुम आओ', 'आप कैसे हैं' / 'तुम कैसे हो'।"
+    },
+    "examples": [
+      {
+        "devanagari": "आप अंदर आइए।",
+        "roman": "aap andar aaiye.",
+        "en": "Please come inside. (formal)",
+        "breakdown": "आप (you, formal) + अंदर (inside) + आइए (come, polite imp)"
+      },
+      {
+        "devanagari": "तुम यहाँ बैठो।",
+        "roman": "tum yahaan baitho.",
+        "en": "Sit here. (familiar)",
+        "breakdown": "तुम (you, familiar) + यहाँ (here) + बैठो (sit, familiar imp)"
+      },
+      {
+        "devanagari": "आप हिंदी बोलते हैं।",
+        "roman": "aap hindii bolte hain.",
+        "en": "You speak Hindi. (formal)",
+        "breakdown": "आप (you, formal) + हिंदी (Hindi) + बोलते हैं (speak, pl/hon)"
+      }
+    ]
+  },
+  {
+    "id": "HI-LAW-12",
+    "lang": "hi",
+    "category": "possession",
+    "difficulty": 2,
+    "title": {
+      "en": "Possession Marker Agreement (का / के / की Agrees with the Possessed Noun)",
+      "hi": "संबंध कारक संगति (का / के / की का मेल स्वामित्व वाली वस्तु से)"
+    },
+    "summary": {
+      "en": "Possessive markers (का/के/की, मेरा/मेरे/मेरी, आपका/आपके/आपकी) agree with the POSSESSED thing, NOT the owner.",
+      "hi": "संबंध कारक (का/के/की, मेरा/मेरे/मेरी, आपका/आपके/आपकी) स्वामी के अनुसार नहीं, बल्कि उस वस्तु या व्यक्ति के लिंग-वचन के अनुसार बदलते हैं जिसका स्वामित्व है।"
+    },
+    "formula": {
+      "en": "[Owner] + का (possessed m.sg) / के (possessed m.pl or oblique) / की (possessed f.sg/pl) + [Possessed Noun]",
+      "hi": "[स्वामी] + का (वस्तु पु. एकवचन) / के (वस्तु पु. बहुवचन या तिर्यक) / की (वस्तु स्त्रीलिंग) + [वस्तु]"
+    },
+    "explanation": {
+      "en": "Whether the owner is male or female does not matter for का/के/की or मेरा/मेरी. Look ONLY at the noun that comes right after it: 'किताब' is feminine, so even a man says 'मेरी किताब' and 'राम की किताब'. 'घर' is masculine singular, so even a woman says 'मेरा घर' and 'सीता का घर'.",
+      "hi": "स्वामी पुरुष हो या स्त्री, इससे का/के/की या मेरा/मेरी का रूप तय नहीं होता। केवल बाद में आने वाली संज्ञा को देखें: 'किताब' स्त्रीलिंग है, इसलिए पुरुष भी 'मेरी किताब' और 'राम की किताब' कहेगा। 'घर' पुल्लिंग एकवचन है, इसलिए स्त्री भी 'मेरा घर' और 'सीता का घर' कहेगी।"
+    },
+    "common_mistake": {
+      "en": "Matching the possessive to the speaker/owner instead of the possessed noun: 'मेरा किताब' or 'मेरी घर'.",
+      "hi": "संबंध कारक को वस्तु के बजाय वक्ता या स्वामी से मिलाना: 'मेरा किताब' या 'मेरी घर'।"
+    },
+    "fix_rule": {
+      "en": "Check the gender and number of the possessed noun and choose का/मेरा (m.sg), के/मेरे (m.pl/obl), or की/मेरी (f): 'मेरी किताब', 'मेरा घर'.",
+      "hi": "बाद वाली संज्ञा का लिंग और वचन देखकर का/मेरा (पु. एकवचन), के/मेरे (पु. बहुवचन/तिर्यक), या की/मेरी (स्त्री.) चुनें: 'मेरी किताब', 'मेरा घर'।"
+    },
+    "examples": [
+      {
+        "devanagari": "यह मेरी किताब है।",
+        "roman": "yah merii kitaab hai.",
+        "en": "This is my book.",
+        "breakdown": "यह (this) + मेरी (my, f) + किताब (book, f) + है (is)"
+      },
+      {
+        "devanagari": "वह मेरा घर है।",
+        "roman": "vah meraa ghar hai.",
+        "en": "That is my house.",
+        "breakdown": "वह (that) + मेरा (my, m.sg) + घर (house, m.sg) + है (is)"
+      },
+      {
+        "devanagari": "यह राम की बहन है।",
+        "roman": "yah raam kii bahan hai.",
+        "en": "This is Ram's sister.",
+        "breakdown": "यह (this) + राम (Ram) + की ('s, f) + बहन (sister, f) + है (is)"
+      }
+    ]
+  }
+]
